@@ -1,0 +1,4434 @@
+
+{
+    "1": {
+        "name": "Hana Cherif",
+        "skills": [
+            "Project Management",
+            "Data Analysis",
+            "Communication"
+        ],
+        "Years of Experience": "15",
+        "salary_range": "150000 - 180000 DZD",
+        "preferred_locations": [
+            "Algiers",
+            "Oran"
+        ],
+        "desired_jobs": [
+            "Project Manager"
+        ]
+    },
+    "2": {
+        "name": "Yacine Benali",
+        "skills": [
+            "Web Development",
+            "Software Engineering",
+            "Java",
+            "Python",
+            "Database Management"
+        ],
+        "Years of Experience": "8",
+        "salary_range": "120000 - 150000 DZD",
+        "preferred_locations": [
+            "Constantine",
+            "Annaba",
+            "Skikda",
+            "Setif"
+        ],
+        "desired_jobs": [
+            "Software Engineer",
+            "Web Developer"
+        ]
+    },
+    "3": {
+        "name": "Nadia Khelifi",
+        "skills": [
+            "Marketing Strategy",
+            "Social Media Marketing"
+        ],
+        "Years of Experience": "10",
+        "salary_range": "110000 - 140000 DZD",
+        "preferred_locations": [
+            "Algiers"
+        ],
+        "desired_jobs": [
+            "Marketing Manager",
+            "Digital Marketing Specialist",
+            "Brand Manager"
+        ]
+    },
+    "4": {
+        "name": "Ali Bouaziz",
+        "skills": [
+            "Electrical Engineering",
+            "Power Systems",
+            "Automation",
+            "CAD/CAM",
+            "PLC Programming",
+            "Renewable Energy",
+            "Testing"
+        ],
+        "Years of Experience": "12",
+        "salary_range": "130000 - 160000 DZD",
+        "preferred_locations": [
+            "Oran",
+            "Tlemcen",
+            "Sidi Bel Abbes",
+            "Mostaganem",
+            "Chlef"
+        ],
+        "desired_jobs": [
+            "Electrical Engineer"
+        ]
+    },
+    "5": {
+        "name": "Samira Djebli",
+        "skills": [
+            "Human Resources Management",
+            "Recruitment",
+            "Employee Relations"
+        ],
+        "Years of Experience": "7",
+        "salary_range": "90000 - 120000 DZD",
+        "preferred_locations": [
+            "Algiers",
+            "Boumerdes"
+        ],
+        "desired_jobs": [
+            "HR Manager",
+            "Recruiter"
+        ]
+    },
+    "6": {
+        "name": "Mohamed Amine Zerrouki",
+        "skills": [
+            "Network Administration",
+            "System Administration",
+            "Cybersecurity",
+            "Cloud Computing"
+        ],
+        "Years of Experience": "9",
+        "salary_range": "100000 - 130000 DZD",
+        "preferred_locations": [
+            "Constantine",
+            "Batna",
+            "Oum El Bouaghi",
+            "Biskra"
+        ],
+        "desired_jobs": [
+            "Network Administrator",
+            "Cybersecurity Analyst"
+        ]
+    },
+    "7": {
+        "name": "Kheiraoui Fatima Zohra",
+        "skills": [
+            "Accounting",
+            "Financial Reporting",
+            "Taxation"
+        ],
+        "Years of Experience": "6",
+        "salary_range": "80000 - 110000 DZD",
+        "preferred_locations": [
+            "Algiers",
+            "Medea",
+            "Ain Defla",
+            "Tipaza"
+        ],
+        "desired_jobs": [
+            "Accountant",
+            "Financial Analyst",
+            "Auditor"
+        ]
+    },
+    "8": {
+        "name": "Abdelkader Belkacem",
+        "skills": [
+            "Mechanical Engineering",
+            "Design",
+            "Manufacturing",
+            "Thermodynamics",
+            "Fluid Mechanics"
+        ],
+        "Years of Experience": "11",
+        "salary_range": "125000 - 155000 DZD",
+        "preferred_locations": [
+            "Oran"
+        ],
+        "desired_jobs": [
+            "Mechanical Engineer",
+            "Design Engineer"
+        ]
+    },
+    "9": {
+        "name": "Lina Saidani",
+        "skills": [
+            "Business Development",
+            "Sales Management",
+            "Customer Relationship Management",
+            "Negotiation",
+            "Market Analysis",
+            "Strategic Partnerships",
+            "Communication",
+            "Leadership"
+        ],
+        "Years of Experience": "14",
+        "salary_range": "140000 - 170000 DZD",
+        "preferred_locations": [
+            "Algiers",
+            "Annaba",
+            "El Tarf",
+            "Skikda",
+            "Guelma"
+        ],
+        "desired_jobs": [
+            "Business Development Manager"
+        ]
+    },
+    "10": {
+        "name": "Omar Brahimi",
+        "skills": [
+            "Civil Engineering",
+            "Structural Design",
+            "Construction Management"
+        ],
+        "Years of Experience": "13",
+        "salary_range": "135000 - 165000 DZD",
+        "preferred_locations": [
+            "Setif",
+            "Biskra"
+        ],
+        "desired_jobs": [
+            "Civil Engineer",
+            "Construction Manager",
+            "Project Manager"
+        ]
+    },
+    "11": {
+        "name": "Sarah Benyahia",
+        "skills": [
+            "Pharmacy",
+            "Pharmaceutical Care",
+            "Drug Information",
+            "Pharmacokinetics"
+        ],
+        "Years of Experience": "5",
+        "salary_range": "95000 - 125000 DZD",
+        "preferred_locations": [
+            "Algiers",
+            "Tizi Ouzou",
+            "Bouira",
+            "Blida"
+        ],
+        "desired_jobs": [
+            "Pharmacist"
+        ]
+    },
+    "12": {
+        "name": "Imad Eddine Hamidi",
+        "skills": [
+            "Information Technology",
+            "IT Support"
+        ],
+        "Years of Experience": "4",
+        "salary_range": "70000 - 100000 DZD",
+        "preferred_locations": [
+            "Oran",
+            "Arzew",
+            "Relizane",
+            "Mostaganem"
+        ],
+        "desired_jobs": [
+            "IT Support Specialist"
+        ]
+    },
+    "13": {
+        "name": "Amel Boualem",
+        "skills": [
+            "Education",
+            "Teaching",
+            "Curriculum Development",
+            "Classroom Management",
+            "Student Assessment",
+            "Educational Technology",
+            "Mentoring"
+        ],
+        "Years of Experience": "16",
+        "salary_range": "105000 - 135000 DZD",
+        "preferred_locations": [
+            "Algiers",
+            "Bejaia"
+        ],
+        "desired_jobs": [
+            "Teacher",
+            "Education Consultant"
+        ]
+    },
+    "14": {
+        "name": "Fouad Djemai",
+        "skills": [
+            "Logistics",
+            "Supply Chain Management",
+            "Inventory Management"
+        ],
+        "Years of Experience": "10",
+        "salary_range": "115000 - 145000 DZD",
+        "preferred_locations": [
+            "Constantine",
+            "Guelma",
+            "Souk Ahras",
+            "Oum El Bouaghi",
+            "Khenchela"
+        ],
+        "desired_jobs": [
+            "Logistics Manager",
+            "Supply Chain Analyst"
+        ]
+    },
+    "15": {
+        "name": "Rima Belhadj",
+        "skills": [
+            "Biotechnology",
+            "Molecular Biology",
+            "Cell Culture"
+        ],
+        "Years of Experience": "7",
+        "salary_range": "100000 - 130000 DZD",
+        "preferred_locations": [
+            "Algiers",
+            "Sidi Bel Abbes"
+        ],
+        "desired_jobs": [
+            "Biotechnologist",
+            "Research Assistant"
+        ]
+    },
+    "16": {
+        "name": "Bilal Meziani",
+        "skills": [
+            "Telecommunications Engineering",
+            "Network Design",
+            "Wireless Communication",
+            "Optical Fiber",
+            "Signal Processing"
+        ],
+        "Years of Experience": "11",
+        "salary_range": "120000 - 150000 DZD",
+        "preferred_locations": [
+            "Oran",
+            "Chlef",
+            "Ain Temouchent",
+            "Mascara"
+        ],
+        "desired_jobs": [
+            "Telecommunications Engineer",
+            "Network Engineer"
+        ]
+    },
+    "17": {
+        "name": "Yasmine Kaddour",
+        "skills": [
+            "Journalism",
+            "Writing",
+            "Editing"
+        ],
+        "Years of Experience": "8",
+        "salary_range": "95000 - 125000 DZD",
+        "preferred_locations": [
+            "Algiers",
+            "Skikda"
+        ],
+        "desired_jobs": [
+            "Journalist",
+            "Content Writer"
+        ]
+    },
+    "18": {
+        "name": "Sofiane Merzouk",
+        "skills": [
+            "Banking",
+            "Financial Services",
+            "Credit Analysis",
+            "Risk Management"
+        ],
+        "Years of Experience": "6",
+        "salary_range": "85000 - 115000 DZD",
+        "preferred_locations": [
+            "Constantine",
+            "Khenchela",
+            "Tebessa",
+            "Batna"
+        ],
+        "desired_jobs": [
+            "Bank Teller",
+            "Credit Analyst"
+        ]
+    },
+    "19": {
+        "name": "Nassima Benamar",
+        "skills": [
+            "Architecture",
+            "Architectural Design",
+            "Urban Planning",
+            "3D Modeling"
+        ],
+        "Years of Experience": "9",
+        "salary_range": "110000 - 140000 DZD",
+        "preferred_locations": [
+            "Algiers",
+            "Tipaza",
+            "Blida",
+            "Boumerdes"
+        ],
+        "desired_jobs": [
+            "Architect"
+        ]
+    },
+    "20": {
+        "name": "Hamza Boukhari",
+        "skills": [
+            "Agriculture",
+            "Agronomy",
+            "Crop Production",
+            "Livestock Management"
+        ],
+        "Years of Experience": "12",
+        "salary_range": "100000 - 130000 DZD",
+        "preferred_locations": [
+            "Setif",
+            "Mila"
+        ],
+        "desired_jobs": [
+            "Agronomist",
+            "Farm Manager"
+        ]
+    },
+    "21": {
+        "name": "Amira Mansouri",
+        "skills": [
+            "Customer Service",
+            "Communication",
+            "Problem Solving"
+        ],
+        "Years of Experience": "3",
+        "salary_range": "60000 - 80000 DZD",
+        "preferred_locations": [
+            "Algiers",
+            "Oran",
+            "Constantine"
+        ],
+        "desired_jobs": [
+            "Customer Service Representative"
+        ]
+    },
+    "22": {
+        "name": "Idris Ait Ahmed",
+        "skills": [
+            "Data Entry",
+            "Administrative Support"
+        ],
+        "Years of Experience": "1",
+        "salary_range": "40000 - 60000 DZD",
+        "preferred_locations": [
+            "Setif",
+            "Batna"
+        ],
+        "desired_jobs": [
+            "Data Entry Clerk",
+            "Administrative Assistant"
+        ]
+    },
+    "23": {
+        "name": "Kenza Haddad",
+        "skills": [
+            "Graphic Design",
+            "Adobe Creative Suite"
+        ],
+        "Years of Experience": "5",
+        "salary_range": "75000 - 105000 DZD",
+        "preferred_locations": [
+            "Algiers",
+            "Tizi Ouzou"
+        ],
+        "desired_jobs": [
+            "Graphic Designer"
+        ]
+    },
+    "24": {
+        "name": "Rami Benyoucef",
+        "skills": [
+            "Sales",
+            "Marketing",
+            "Negotiation"
+        ],
+        "Years of Experience": "7",
+        "salary_range": "90000 - 120000 DZD",
+        "preferred_locations": [
+            "Oran",
+            "Sidi Bel Abbes"
+        ],
+        "desired_jobs": [
+            "Sales Representative",
+            "Marketing Assistant"
+        ]
+    },
+    "25": {
+        "name": "Lilia Ferhat",
+        "skills": [
+            "Teaching English as a Foreign Language",
+            "Tutoring"
+        ],
+        "Years of Experience": "2",
+        "salary_range": "50000 - 70000 DZD",
+        "preferred_locations": [
+            "Algiers",
+            "Bejaia",
+            "Tlemcen"
+        ],
+        "desired_jobs": [
+            "English Teacher"
+        ]
+    },
+    "26": {
+        "name": "Walid Abbas",
+        "skills": [
+            "Carpentry",
+            "Construction"
+        ],
+        "Years of Experience": "10",
+        "salary_range": "80000 - 110000 DZD",
+        "preferred_locations": [
+            "Constantine",
+            "Annaba"
+        ],
+        "desired_jobs": [
+            "Carpenter"
+        ]
+    },
+    "27": {
+        "name": "Sihem Rahmani",
+        "skills": [
+            "Nursing",
+            "Patient Care"
+        ],
+        "Years of Experience": "6",
+        "salary_range": "95000 - 125000 DZD",
+        "preferred_locations": [
+            "Algiers",
+            "Setif",
+            "Oran"
+        ],
+        "desired_jobs": [
+            "Nurse"
+        ]
+    },
+    "28": {
+        "name": "Anis Belaidi",
+        "skills": [
+            "Restaurant Management",
+            "Hospitality"
+        ],
+        "Years of Experience": "9",
+        "salary_range": "100000 - 130000 DZD",
+        "preferred_locations": [
+            "Oran",
+            "Mostaganem"
+        ],
+        "desired_jobs": [
+            "Restaurant Manager"
+        ]
+    },
+    "29": {
+        "name": "Mouna Guerfi",
+        "skills": [
+            "Fashion Design",
+            "Sewing"
+        ],
+        "Years of Experience": "4",
+        "salary_range": "70000 - 100000 DZD",
+        "preferred_locations": [
+            "Algiers"
+        ],
+        "desired_jobs": [
+            "Fashion Designer"
+        ]
+    },
+    "30": {
+        "name": "Nabil Khelil",
+        "skills": [
+            "Auto Mechanics",
+            "Vehicle Maintenance"
+        ],
+        "Years of Experience": "8",
+        "salary_range": "85000 - 115000 DZD",
+        "preferred_locations": [
+            "Batna",
+            "Biskra"
+        ],
+        "desired_jobs": [
+            "Auto Mechanic"
+        ]
+    },
+    "31": {
+        "name": "Ryma Bouzidi",
+        "skills": [
+            "Event Planning",
+            "Coordination"
+        ],
+        "Years of Experience": "5",
+        "salary_range": "75000 - 105000 DZD",
+        "preferred_locations": [
+            "Algiers",
+            "Tipaza"
+        ],
+        "desired_jobs": [
+            "Event Planner"
+        ]
+    },
+    "32": {
+        "name": "Farid Djaafar",
+        "skills": [
+            "Plumbing",
+            "Installation"
+        ],
+        "Years of Experience": "7",
+        "salary_range": "80000 - 110000 DZD",
+        "preferred_locations": [
+            "Constantine",
+            "Skikda"
+        ],
+        "desired_jobs": [
+            "Plumber"
+        ]
+    },
+    "33": {
+        "name": "Imene Benalioua",
+        "skills": [
+            "Hairdressing",
+            "Styling"
+        ],
+        "Years of Experience": "3",
+        "salary_range": "65000 - 95000 DZD",
+        "preferred_locations": [
+            "Oran",
+            "Tlemcen"
+        ],
+        "desired_jobs": [
+            "Hairdresser"
+        ]
+    },
+    "34": {
+        "name": "Youssef Belarbi",
+        "skills": [
+            "Welding",
+            "Fabrication"
+        ],
+        "Years of Experience": "9",
+        "salary_range": "90000 - 120000 DZD",
+        "preferred_locations": [
+            "Setif",
+            "Mila"
+        ],
+        "desired_jobs": [
+            "Welder"
+        ]
+    },
+    "35": {
+        "name": "Kheira Medjdoub",
+        "skills": [
+            "Childcare",
+            "Early Childhood Education"
+        ],
+        "Years of Experience": "4",
+        "salary_range": "60000 - 80000 DZD",
+        "preferred_locations": [
+            "Algiers",
+            "Boumerdes"
+        ],
+        "desired_jobs": [
+            "Childcare Worker"
+        ]
+    },
+    "36": {
+        "name": "Abdelhakim Saidi",
+        "skills": [
+            "Painting",
+            "Decoration"
+        ],
+        "Years of Experience": "6",
+        "salary_range": "75000 - 105000 DZD",
+        "preferred_locations": [
+            "Constantine",
+            "Guelma"
+        ],
+        "desired_jobs": [
+            "Painter"
+        ]
+    },
+    "37": {
+        "name": "Nourhene Bensalem",
+        "skills": [
+            "Massage Therapy",
+            "Relaxation"
+        ],
+        "Years of Experience": "2",
+        "salary_range": "55000 - 75000 DZD",
+        "preferred_locations": [
+            "Oran"
+        ],
+        "desired_jobs": [
+            "Massage Therapist"
+        ]
+    },
+    "38": {
+        "name": "Mohamed Reda Khedim",
+        "skills": [
+            "Electrician",
+            "Wiring"
+        ],
+        "Years of Experience": "8",
+        "salary_range": "80000 - 110000 DZD",
+        "preferred_locations": [
+            "Batna",
+            "Oum El Bouaghi"
+        ],
+        "desired_jobs": [
+            "Electrician"
+        ]
+    },
+    "39": {
+        "name": "Siham Aribi",
+        "skills": [
+            "Cooking",
+            "Baking"
+        ],
+        "Years of Experience": "5",
+        "salary_range": "70000 - 100000 DZD",
+        "preferred_locations": [
+            "Algiers",
+            "Bejaia"
+        ],
+        "desired_jobs": [
+            "Cook",
+            "Baker"
+        ]
+    },
+    "40": {
+        "name": "Fares Belhocine",
+        "skills": [
+            "Gardening",
+            "Landscaping"
+        ],
+        "Years of Experience": "7",
+        "salary_range": "75000 - 105000 DZD",
+        "preferred_locations": [
+            "Constantine"
+        ],
+        "desired_jobs": [
+            "Gardener",
+            "Landscaper"
+        ]
+    },
+    "41": {
+        "name": "Lamia Boukhalfa",
+        "skills": [
+            "Cleaning Services"
+        ],
+        "Years of Experience": "1",
+        "salary_range": "45000 - 65000 DZD",
+        "preferred_locations": [
+            "Oran",
+            "Chlef"
+        ],
+        "desired_jobs": [
+            "Cleaner"
+        ]
+    },
+    "42": {
+        "name": "Ahmed Taibi",
+        "skills": [
+            "Security",
+            "Surveillance"
+        ],
+        "Years of Experience": "9",
+        "salary_range": "80000 - 110000 DZD",
+        "preferred_locations": [
+            "Algiers",
+            "Tizi Ouzou"
+        ],
+        "desired_jobs": [
+            "Security Guard"
+        ]
+    },
+    "43": {
+        "name": "Zineb Gherbi",
+        "skills": [
+            "Receptionist",
+            "Customer Service"
+        ],
+        "Years of Experience": "3",
+        "salary_range": "55000 - 75000 DZD",
+        "preferred_locations": [
+            "Constantine",
+            "Annaba"
+        ],
+        "desired_jobs": [
+            "Receptionist"
+        ]
+    },
+    "44": {
+        "name": "Abdelmalek Benzekri",
+        "skills": [
+            "Driving",
+            "Delivery"
+        ],
+        "Years of Experience": "5",
+        "salary_range": "60000 - 80000 DZD",
+        "preferred_locations": [
+            "Oran",
+            "Sidi Bel Abbes"
+        ],
+        "desired_jobs": [
+            "Driver"
+        ]
+    },
+    "45": {
+        "name": "Khadija Boumaza",
+        "skills": [
+            "Pharmacy Technician",
+            "Dispensing"
+        ],
+        "Years of Experience": "4",
+        "salary_range": "70000 - 100000 DZD",
+        "preferred_locations": [
+            "Algiers",
+            "Setif"
+        ],
+        "desired_jobs": [
+            "Pharmacy Technician"
+        ]
+    },
+    "46": {
+        "name": "Omar Fellah",
+        "skills": [
+            "Warehouse Management",
+            "Inventory"
+        ],
+        "Years of Experience": "7",
+        "salary_range": "75000 - 105000 DZD",
+        "preferred_locations": [
+            "Constantine",
+            "Batna"
+        ],
+        "desired_jobs": [
+            "Warehouse Manager"
+        ]
+    },
+    "47": {
+        "name": "Safa Mekki",
+        "skills": [
+            "Cashier",
+            "Retail"
+        ],
+        "Years of Experience": "2",
+        "salary_range": "45000 - 65000 DZD",
+        "preferred_locations": [
+            "Oran",
+            "Mostaganem"
+        ],
+        "desired_jobs": [
+            "Cashier"
+        ]
+    },
+    "48": {
+        "name": "Hicham Benyahia",
+        "skills": [
+            "IT Support",
+            "Networking Basics"
+        ],
+        "Years of Experience": "3",
+        "salary_range": "65000 - 95000 DZD",
+        "preferred_locations": [
+            "Algiers"
+        ],
+        "desired_jobs": [
+            "IT Support Technician"
+        ]
+    },
+    "49": {
+        "name": "Nour El Houda Djilali",
+        "skills": [
+            "Administrative Assistant",
+            "Data Entry"
+        ],
+        "Years of Experience": "6",
+        "salary_range": "70000 - 100000 DZD",
+        "preferred_locations": [
+            "Constantine",
+            "Skikda"
+        ],
+        "desired_jobs": [
+            "Administrative Assistant"
+        ]
+    },
+    "50": {
+        "name": "Riad Bouabdallah",
+        "skills": [
+            "Marketing Assistant",
+            "Social Media"
+        ],
+        "Years of Experience": "4",
+        "salary_range": "60000 - 80000 DZD",
+        "preferred_locations": [
+            "Oran",
+            "Tlemcen"
+        ],
+        "desired_jobs": [
+            "Marketing Assistant"
+        ]
+    },
+    "51": {
+        "name": "Manel Zerrouk",
+        "skills": [
+            "Sales Assistant",
+            "Customer Service"
+        ],
+        "Years of Experience": "5",
+        "salary_range": "65000 - 95000 DZD",
+        "preferred_locations": [
+            "Algiers",
+            "Bejaia"
+        ],
+        "desired_jobs": [
+            "Sales Assistant"
+        ]
+    },
+    "52": {
+        "name": "Abdelkrim Hamzaoui",
+        "skills": [
+            "Logistics Assistant",
+            "Transportation"
+        ],
+        "Years of Experience": "6",
+        "salary_range": "70000 - 100000 DZD",
+        "preferred_locations": [
+            "Constantine"
+        ],
+        "desired_jobs": [
+            "Logistics Assistant"
+        ]
+    },
+    "53": {
+        "name": "Amira Belkheir",
+        "skills": [
+            "HR Assistant",
+            "Recruitment Support"
+        ],
+        "Years of Experience": "3",
+        "salary_range": "60000 - 80000 DZD",
+        "preferred_locations": [
+            "Oran",
+            "Chlef"
+        ],
+        "desired_jobs": [
+            "HR Assistant"
+        ]
+    },
+    "54": {
+        "name": "Faycal Madani",
+        "skills": [
+            "Accounting Assistant",
+            "Bookkeeping"
+        ],
+        "Years of Experience": "5",
+        "salary_range": "65000 - 95000 DZD",
+        "preferred_locations": [
+            "Algiers",
+            "Tizi Ouzou"
+        ],
+        "desired_jobs": [
+            "Accounting Assistant"
+        ]
+    },
+    "55": {
+        "name": "Sihem Benhalima",
+        "skills": [
+            "Technical Support",
+            "Troubleshooting"
+        ],
+        "Years of Experience": "7",
+        "salary_range": "75000 - 105000 DZD",
+        "preferred_locations": [
+            "Constantine",
+            "Annaba"
+        ],
+        "desired_jobs": [
+            "Technical Support Specialist"
+        ]
+    },
+    "56": {
+        "name": "Yacine Bouregaa",
+        "skills": [
+            "Project Coordinator",
+            "Planning"
+        ],
+        "Years of Experience": "8",
+        "salary_range": "80000 - 110000 DZD",
+        "preferred_locations": [
+            "Oran",
+            "Sidi Bel Abbes"
+        ],
+        "desired_jobs": [
+            "Project Coordinator"
+        ]
+    },
+    "57": {
+        "name": "Nadia Slimani",
+        "skills": [
+            "Content Creator",
+            "Writing"
+        ],
+        "Years of Experience": "4",
+        "salary_range": "60000 - 80000 DZD",
+        "preferred_locations": [
+            "Algiers",
+            "Setif"
+        ],
+        "desired_jobs": [
+            "Content Creator"
+        ]
+    },
+    "58": {
+        "name": "Ali Boukerrou",
+        "skills": [
+            "Network Technician",
+            "Installation"
+        ],
+        "Years of Experience": "6",
+        "salary_range": "70000 - 100000 DZD",
+        "preferred_locations": [
+            "Constantine",
+            "Batna"
+        ],
+        "desired_jobs": [
+            "Network Technician"
+        ]
+    },
+    "59": {
+        "name": "Samira Khelifi",
+        "skills": [
+            "Digital Marketing",
+            "SEO"
+        ],
+        "Years of Experience": "5",
+        "salary_range": "75000 - 105000 DZD",
+        "preferred_locations": [
+            "Oran",
+            "Mostaganem"
+        ],
+        "desired_jobs": [
+            "Digital Marketing Specialist"
+        ]
+    },
+    "60": {
+        "name": "Mohamed Amine Benali",
+        "skills": [
+            "System Administrator",
+            "Linux"
+        ],
+        "Years of Experience": "7",
+        "salary_range": "80000 - 110000 DZD",
+        "preferred_locations": [
+            "Algiers"
+        ],
+        "desired_jobs": [
+            "System Administrator"
+        ]
+    },
+    "61": {
+        "name": "Kheiraoui Fatima",
+        "skills": [
+            "Financial Analyst",
+            "Reporting"
+        ],
+        "Years of Experience": "8",
+        "salary_range": "85000 - 115000 DZD",
+        "preferred_locations": [
+            "Constantine",
+            "Skikda"
+        ],
+        "desired_jobs": [
+            "Financial Analyst"
+        ]
+    },
+    "62": {
+        "name": "Abdelkader Belarbi",
+        "skills": [
+            "Mechanical Technician",
+            "Maintenance"
+        ],
+        "Years of Experience": "6",
+        "salary_range": "70000 - 100000 DZD",
+        "preferred_locations": [
+            "Oran",
+            "Tlemcen"
+        ],
+        "desired_jobs": [
+            "Mechanical Technician"
+        ]
+    },
+    "63": {
+        "name": "Lina Said",
+        "skills": [
+            "Business Analyst",
+            "Requirements Gathering"
+        ],
+        "Years of Experience": "9",
+        "salary_range": "90000 - 120000 DZD",
+        "preferred_locations": [
+            "Algiers",
+            "Bejaia"
+        ],
+        "desired_jobs": [
+            "Business Analyst"
+        ]
+    },
+    "64": {
+        "name": "Omar Brahim",
+        "skills": [
+            "Civil Technician",
+            "Surveying"
+        ],
+        "Years of Experience": "7",
+        "salary_range": "75000 - 105000 DZD",
+        "preferred_locations": [
+            "Constantine"
+        ],
+        "desired_jobs": [
+            "Civil Technician"
+        ]
+    },
+    "65": {
+        "name": "Sarah Benyahiaoui",
+        "skills": [
+            "Pharmacy Assistant",
+            "Customer Service"
+        ],
+        "Years of Experience": "3",
+        "salary_range": "60000 - 80000 DZD",
+        "preferred_locations": [
+            "Oran",
+            "Chlef"
+        ],
+        "desired_jobs": [
+            "Pharmacy Assistant"
+        ]
+    },
+    "66": {
+        "name": "Imad Eddine Hamidi",
+        "skills": [
+            "IT Technician",
+            "Hardware"
+        ],
+        "Years of Experience": "5",
+        "salary_range": "65000 - 95000 DZD",
+        "preferred_locations": [
+            "Algiers",
+            "Tizi Ouzou"
+        ],
+        "desired_jobs": [
+            "IT Technician"
+        ]
+    },
+    "67": {
+        "name": "Amel Boualem",
+        "skills": [
+            "Teacher Assistant",
+            "Support"
+        ],
+        "Years of Experience": "6",
+        "salary_range": "70000 - 100000 DZD",
+        "preferred_locations": [
+            "Constantine",
+            "Annaba"
+        ],
+        "desired_jobs": [
+            "Teacher Assistant"
+        ]
+    },
+    "68": {
+        "name": "Fouad Djemai",
+        "skills": [
+            "Logistics Coordinator",
+            "Planning"
+        ],
+        "Years of Experience": "8",
+        "salary_range": "80000 - 110000 DZD",
+        "preferred_locations": [
+            "Oran",
+            "Sidi Bel Abbes"
+        ],
+        "desired_jobs": [
+            "Logistics Coordinator"
+        ]
+    },
+    "69": {
+        "name": "Rima Belhadj",
+        "skills": [
+            "Lab Technician",
+            "Analysis"
+        ],
+        "Years of Experience": "5",
+        "salary_range": "65000 - 95000 DZD",
+        "preferred_locations": [
+            "Algiers",
+            "Setif"
+        ],
+        "desired_jobs": [
+            "Lab Technician"
+        ]
+    },
+    "70": {
+        "name": "Bilal Meziani",
+        "skills": [
+            "Telecom Technician",
+            "Installation"
+        ],
+        "Years of Experience": "7",
+        "salary_range": "75000 - 105000 DZD",
+        "preferred_locations": [
+            "Constantine",
+            "Batna"
+        ],
+        "desired_jobs": [
+            "Telecom Technician"
+        ]
+    },
+    "71": {
+        "name": "Yasmine Kaddour",
+        "skills": [
+            "Copywriter",
+            "Content Marketing"
+        ],
+        "Years of Experience": "6",
+        "salary_range": "70000 - 100000 DZD",
+        "preferred_locations": [
+            "Oran",
+            "Mostaganem"
+        ],
+        "desired_jobs": [
+            "Copywriter"
+        ]
+    },
+    "72": {
+        "name": "Sofiane Merzouk",
+        "skills": [
+            "Bank Teller",
+            "Customer Service"
+        ],
+        "Years of Experience": "4",
+        "salary_range": "60000 - 80000 DZD",
+        "preferred_locations": [
+            "Algiers"
+        ],
+        "desired_jobs": [
+            "Bank Teller"
+        ]
+    },
+    "73": {
+        "name": "Nassima Benamar",
+        "skills": [
+            "Draftsman",
+            "CAD"
+        ],
+        "Years of Experience": "7",
+        "salary_range": "75000 - 105000 DZD",
+        "preferred_locations": [
+            "Constantine",
+            "Skikda"
+        ],
+        "desired_jobs": [
+            "Draftsman"
+        ]
+    },
+    "74": {
+        "name": "Hamza Boukhari",
+        "skills": [
+            "Agricultural Technician",
+            "Farming"
+        ],
+        "Years of Experience": "8",
+        "salary_range": "80000 - 110000 DZD",
+        "preferred_locations": [
+            "Oran",
+            "Tlemcen"
+        ],
+        "desired_jobs": [
+            "Agricultural Technician"
+        ]
+    },
+    "75": {
+        "name": "Amira Mansouri",
+        "skills": [
+            "Call Center Agent",
+            "Support"
+        ],
+        "Years of Experience": "2",
+        "salary_range": "50000 - 70000 DZD",
+        "preferred_locations": [
+            "Algiers",
+            "Bejaia"
+        ],
+        "desired_jobs": [
+            "Call Center Agent"
+        ]
+    },
+    "76": {
+        "name": "Idris Ait Ahmed",
+        "skills": [
+            "Office Assistant",
+            "Clerical"
+        ],
+        "Years of Experience": "5",
+        "salary_range": "65000 - 95000 DZD",
+        "preferred_locations": [
+            "Constantine"
+        ],
+        "desired_jobs": [
+            "Office Assistant"
+        ]
+    },
+    "77": {
+        "name": "Sami Zerrouki",
+        "skills": [
+            "Python",
+            "Networking",
+            "Machine Learning",
+            "Creativity",
+            "Leadership",
+            "Communication"
+        ],
+        "Years of Experience": "15",
+        "salary_range": "115000 - 145000 DZD",
+        "preferred_locations": [
+            "Batna",
+            "Setif",
+            "Blida"
+        ],
+        "desired_jobs": [
+            "Network Administrator",
+            "Data Scientist Lead",
+            "IT Manager"
+        ]
+    },
+    "78": {
+        "name": "Leila Khelifi",
+        "skills": [
+            "Graphic Design",
+            "Adobe Photoshop",
+            "Illustration",
+            "Teamwork",
+            "Attention to Detail"
+        ],
+        "Years of Experience": "4",
+        "salary_range": "65000 - 85000 DZD",
+        "preferred_locations": [
+            "Algiers",
+            "Oran"
+        ],
+        "desired_jobs": [
+            "Graphic Designer",
+            "Illustrator"
+        ]
+    },
+    "79": {
+        "name": "Ahmed Benaissa",
+        "skills": [
+            "Civil Engineering",
+            "AutoCAD",
+            "Project Management",
+            "Problem Solving",
+            "Site Supervision"
+        ],
+        "Years of Experience": "12",
+        "salary_range": "140000 - 180000 DZD",
+        "preferred_locations": [
+            "Setif",
+            "Constantine",
+            "Algiers",
+            "El Eulma"
+        ],
+        "desired_jobs": [
+            "Civil Engineer",
+            "Construction Manager"
+        ]
+    },
+    "80": {
+        "name": "Fatima Belkacem",
+        "skills": [
+            "Customer Service",
+            "Communication",
+            "CRM Software",
+            "Patience",
+            "Conflict Resolution"
+        ],
+        "Years of Experience": "3",
+        "salary_range": "50000 - 65000 DZD",
+        "preferred_locations": [
+            "Oran",
+            "Algiers"
+        ],
+        "desired_jobs": [
+            "Customer Service Representative",
+            "Call Center Agent"
+        ]
+    },
+    "81": {
+        "name": "Karim Haddad",
+        "skills": [
+            "Sales Management",
+            "Negotiation",
+            "Team Leadership",
+            "Business Development",
+            "Strategic Thinking"
+        ],
+        "Years of Experience": "10",
+        "salary_range": "130000 - 170000 DZD",
+        "preferred_locations": [
+            "Algiers",
+            "Setif",
+            "Constantine"
+        ],
+        "desired_jobs": [
+            "Sales Manager",
+            "Commercial Director"
+        ]
+    },
+    "82": {
+        "name": "Amina Djoudi",
+        "skills": [
+            "Human Resources",
+            "Recruitment",
+            "Employee Relations",
+            "Organizational Skills",
+            "Discretion"
+        ],
+        "Years of Experience": "7",
+        "salary_range": "90000 - 120000 DZD",
+        "preferred_locations": [
+            "Constantine",
+            "Algiers",
+            "Annaba"
+        ],
+        "desired_jobs": [
+            "HR Generalist",
+            "Recruitment Specialist"
+        ]
+    },
+    "83": {
+        "name": "Youssef Mansouri",
+        "skills": [
+            "Mechanical Engineering",
+            "SolidWorks",
+            "Maintenance",
+            "Troubleshooting",
+            "Adaptability"
+        ],
+        "Years of Experience": "8",
+        "salary_range": "100000 - 135000 DZD",
+        "preferred_locations": [
+            "Setif",
+            "Batna",
+            "El Eulma"
+        ],
+        "desired_jobs": [
+            "Mechanical Engineer",
+            "Maintenance Engineer"
+        ]
+    },
+    "84": {
+        "name": "Sarah Ait Youcef",
+        "skills": [
+            "Financial Accounting",
+            "Excel",
+            "Auditing",
+            "Analytical Skills",
+            "Integrity"
+        ],
+        "Years of Experience": "6",
+        "salary_range": "85000 - 110000 DZD",
+        "preferred_locations": [
+            "Algiers",
+            "Blida",
+            "Tipaza"
+        ],
+        "desired_jobs": [
+            "Accountant",
+            "Auditor"
+        ]
+    },
+    "85": {
+        "name": "Ali Ziani",
+        "skills": [
+            "Web Development",
+            "PHP",
+            "Laravel",
+            "MySQL",
+            "JavaScript",
+            "Problem Solving"
+        ],
+        "Years of Experience": "5",
+        "salary_range": "80000 - 105000 DZD",
+        "preferred_locations": [
+            "Tizi Ouzou",
+            "Algiers",
+            "Bejaia"
+        ],
+        "desired_jobs": [
+            "PHP Developer",
+            "Web Developer",
+            "Backend Developer"
+        ]
+    },
+    "86": {
+        "name": "Nour Bouzid",
+        "skills": [
+            "Marketing Strategy",
+            "Digital Marketing",
+            "SEO",
+            "Content Creation",
+            "Creativity"
+        ],
+        "Years of Experience": "4",
+        "salary_range": "70000 - 95000 DZD",
+        "preferred_locations": [
+            "Algiers",
+            "Oran"
+        ],
+        "desired_jobs": [
+            "Marketing Specialist",
+            "Digital Marketer"
+        ]
+    },
+    "87": {
+        "name": "Omar Fares",
+        "skills": [
+            "Logistics",
+            "Supply Chain Management",
+            "Inventory Control",
+            "Planning",
+            "Team Coordination"
+        ],
+        "Years of Experience": "11",
+        "salary_range": "120000 - 155000 DZD",
+        "preferred_locations": [
+            "Algiers",
+            "Setif",
+            "Oran"
+        ],
+        "desired_jobs": [
+            "Logistics Manager",
+            "Supply Chain Coordinator"
+        ]
+    },
+    "88": {
+        "name": "Lina Gacem",
+        "skills": [
+            "Translation (Arabic/French/English)",
+            "Proofreading",
+            "Attention to Detail",
+            "Time Management"
+        ],
+        "Years of Experience": "6",
+        "salary_range": "70000 - 90000 DZD",
+        "preferred_locations": [
+            "Algiers",
+            "Tizi Ouzou"
+        ],
+        "desired_jobs": [
+            "Translator",
+            "Editor"
+        ]
+    },
+    "89": {
+        "name": "Said Hamdi",
+        "skills": [
+            "Network Administration",
+            "Cisco IOS",
+            "Security",
+            "Troubleshooting",
+            "Analytical Thinking"
+        ],
+        "Years of Experience": "9",
+        "salary_range": "110000 - 140000 DZD",
+        "preferred_locations": [
+            "Constantine",
+            "Algiers",
+            "Setif"
+        ],
+        "desired_jobs": [
+            "Network Administrator",
+            "Systems Engineer"
+        ]
+    },
+    "90": {
+        "name": "Samira Mekki",
+        "skills": [
+            "Teaching (Primary)",
+            "Classroom Management",
+            "Pedagogy",
+            "Patience",
+            "Communication"
+        ],
+        "Years of Experience": "7",
+        "salary_range": "60000 - 75000 DZD",
+        "preferred_locations": [
+            "Setif",
+            "El Eulma",
+            "Bordj Bou Arreridj"
+        ],
+        "desired_jobs": [
+            "Primary School Teacher"
+        ]
+    },
+    "91": {
+        "name": "Hassan Amrani",
+        "skills": [
+            "Electrical Engineering",
+            "PLC Programming",
+            "Maintenance",
+            "Problem Solving",
+            "Safety Conscious"
+        ],
+        "Years of Experience": "13",
+        "salary_range": "135000 - 175000 DZD",
+        "preferred_locations": [
+            "Oran",
+            "Arzew",
+            "Mostaganem"
+        ],
+        "desired_jobs": [
+            "Electrical Engineer",
+            "Automation Engineer"
+        ]
+    },
+    "92": {
+        "name": "Rania Lounis",
+        "skills": [
+            "Data Analysis",
+            "SQL",
+            "Excel",
+            "Power BI",
+            "Attention to Detail",
+            "Reporting"
+        ],
+        "Years of Experience": "3",
+        "salary_range": "75000 - 100000 DZD",
+        "preferred_locations": [
+            "Algiers",
+            "Constantine"
+        ],
+        "desired_jobs": [
+            "Data Analyst",
+            "BI Analyst"
+        ]
+    },
+    "93": {
+        "name": "Mohamed Kadri",
+        "skills": [
+            "Architecture",
+            "AutoCAD",
+            "Revit",
+            "Design",
+            "Creativity",
+            "Collaboration"
+        ],
+        "Years of Experience": "9",
+        "salary_range": "110000 - 145000 DZD",
+        "preferred_locations": [
+            "Algiers",
+            "Oran",
+            "Constantine"
+        ],
+        "desired_jobs": [
+            "Architect",
+            "Architectural Designer"
+        ]
+    },
+    "94": {
+        "name": "Nadia Boualem",
+        "skills": [
+            "Nursing",
+            "Patient Care",
+            "Empathy",
+            "Medication Administration",
+            "Critical Thinking"
+        ],
+        "Years of Experience": "5",
+        "salary_range": "75000 - 95000 DZD",
+        "preferred_locations": [
+            "Setif",
+            "Constantine",
+            "Batna"
+        ],
+        "desired_jobs": [
+            "Registered Nurse",
+            "Clinical Nurse"
+        ]
+    },
+    "95": {
+        "name": "Farid Ait Ahmed",
+        "skills": [
+            "Project Management",
+            "Agile Methodologies",
+            "Risk Management",
+            "Leadership",
+            "Communication"
+        ],
+        "Years of Experience": "14",
+        "salary_range": "160000 - 210000 DZD",
+        "preferred_locations": [
+            "Algiers",
+            "Oran"
+        ],
+        "desired_jobs": [
+            "Project Manager",
+            "Program Manager"
+        ]
+    },
+    "96": {
+        "name": "Leila Hamzaoui",
+        "skills": [
+            "Quality Assurance",
+            "Manual Testing",
+            "Test Cases",
+            "JIRA",
+            "Analytical Skills",
+            "Meticulousness"
+        ],
+        "Years of Experience": "4",
+        "salary_range": "70000 - 90000 DZD",
+        "preferred_locations": [
+            "Algiers",
+            "Setif",
+            "Oran"
+        ],
+        "desired_jobs": [
+            "QA Tester",
+            "Software Test Analyst"
+        ]
+    },
+    "97": {
+        "name": "Rachid Bensaada",
+        "skills": [
+            "DevOps",
+            "AWS",
+            "Docker",
+            "Kubernetes",
+            "CI/CD",
+            "Problem Solving",
+            "Automation Mindset"
+        ],
+        "Years of Experience": "8",
+        "salary_range": "140000 - 185000 DZD",
+        "preferred_locations": [
+            "Algiers",
+            "Oran"
+        ],
+        "desired_jobs": [
+            "DevOps Engineer",
+            "Cloud Engineer"
+        ]
+    },
+    "98": {
+        "name": "Sofia Dahmani",
+        "skills": [
+            "Administrative Support",
+            "MS Office Suite",
+            "Scheduling",
+            "Organization",
+            "Communication"
+        ],
+        "Years of Experience": "2",
+        "salary_range": "50000 - 65000 DZD",
+        "preferred_locations": [
+            "Constantine",
+            "Setif",
+            "El Eulma"
+        ],
+        "desired_jobs": [
+            "Administrative Assistant",
+            "Office Clerk"
+        ]
+    },
+    "99": {
+        "name": "Bilal Chaoui",
+        "skills": [
+            "Frontend Development",
+            "React",
+            "JavaScript",
+            "HTML/CSS",
+            "UI/UX Principles",
+            "Creativity"
+        ],
+        "Years of Experience": "6",
+        "salary_range": "95000 - 130000 DZD",
+        "preferred_locations": [
+            "Algiers",
+            "Tizi Ouzou"
+        ],
+        "desired_jobs": [
+            "Frontend Developer",
+            "Web Developer"
+        ]
+    },
+    "100": {
+        "name": "Houda Mahmoudi",
+        "skills": [
+            "Pharmacy",
+            "Dispensing",
+            "Patient Counseling",
+            "Pharmacology Knowledge",
+            "Accuracy"
+        ],
+        "Years of Experience": "7",
+        "salary_range": "90000 - 115000 DZD",
+        "preferred_locations": [
+            "Setif",
+            "Constantine",
+            "Batna"
+        ],
+        "desired_jobs": [
+            "Pharmacist",
+            "Clinical Pharmacist"
+        ]
+    },
+    "101": {
+        "name": "Salim Benkhelil",
+        "skills": [
+            "Welding",
+            "Metal Fabrication",
+            "Blueprint Reading",
+            "Safety Procedures",
+            "Physical Stamina"
+        ],
+        "Years of Experience": "11",
+        "salary_range": "80000 - 105000 DZD",
+        "preferred_locations": [
+            "Annaba",
+            "Skikda",
+            "Jijel"
+        ],
+        "desired_jobs": [
+            "Welder",
+            "Fabricator"
+        ]
+    },
+    "102": {
+        "name": "Meriem Guendouz",
+        "skills": [
+            "Event Planning",
+            "Coordination",
+            "Budget Management",
+            "Negotiation",
+            "Organizational Skills"
+        ],
+        "Years of Experience": "5",
+        "salary_range": "75000 - 100000 DZD",
+        "preferred_locations": [
+            "Algiers",
+            "Oran"
+        ],
+        "desired_jobs": [
+            "Event Planner",
+            "Event Coordinator"
+        ]
+    },
+    "103": {
+        "name": "Walid Belhadj",
+        "skills": [
+            "Database Administration",
+            "SQL Server",
+            "Backup & Recovery",
+            "Performance Tuning",
+            "Analytical Skills"
+        ],
+        "Years of Experience": "10",
+        "salary_range": "130000 - 170000 DZD",
+        "preferred_locations": [
+            "Algiers",
+            "Constantine"
+        ],
+        "desired_jobs": [
+            "Database Administrator (DBA)"
+        ]
+    },
+    "104": {
+        "name": "Fatiha Belarbi",
+        "skills": [
+            "Legal Research",
+            "Contract Drafting",
+            "Litigation Support",
+            "Attention to Detail",
+            "Confidentiality"
+        ],
+        "Years of Experience": "9",
+        "salary_range": "115000 - 150000 DZD",
+        "preferred_locations": [
+            "Algiers",
+            "Blida"
+        ],
+        "desired_jobs": [
+            "Lawyer",
+            "Legal Counsel"
+        ]
+    },
+    "105": {
+        "name": "Abdelkader Abbas",
+        "skills": [
+            "IT Support",
+            "Troubleshooting",
+            "Windows/Mac OS",
+            "Customer Service",
+            "Problem Solving"
+        ],
+        "Years of Experience": "4",
+        "salary_range": "60000 - 80000 DZD",
+        "preferred_locations": [
+            "Setif",
+            "El Eulma",
+            "Constantine"
+        ],
+        "desired_jobs": [
+            "IT Support Specialist",
+            "Help Desk Technician"
+        ]
+    },
+    "106": {
+        "name": "Zineb Kaddour",
+        "skills": [
+            "Research (Biology)",
+            "Molecular Biology Techniques",
+            "Data Analysis",
+            "Scientific Writing",
+            "Critical Thinking"
+        ],
+        "Years of Experience": "6",
+        "salary_range": "85000 - 110000 DZD",
+        "preferred_locations": [
+            "Algiers (Institutes)",
+            "Constantine (University)"
+        ],
+        "desired_jobs": [
+            "Research Scientist",
+            "Biologist"
+        ]
+    },
+    "107": {
+        "name": "Ishak Ferhat",
+        "skills": [
+            "Automotive Mechanic",
+            "Engine Repair",
+            "Diagnostics",
+            "Vehicle Maintenance",
+            "Manual Dexterity"
+        ],
+        "Years of Experience": "12",
+        "salary_range": "75000 - 95000 DZD",
+        "preferred_locations": [
+            "Oran",
+            "Algiers",
+            "Setif"
+        ],
+        "desired_jobs": [
+            "Automotive Mechanic",
+            "Technician"
+        ]
+    },
+    "108": {
+        "name": "Siham Zemmouri",
+        "skills": [
+            "iOS Development",
+            "Swift",
+            "Xcode",
+            "UI/UX Implementation",
+            "Problem Solving",
+            "Teamwork"
+        ],
+        "Years of Experience": "5",
+        "salary_range": "100000 - 135000 DZD",
+        "preferred_locations": [
+            "Algiers",
+            "Oran"
+        ],
+        "desired_jobs": [
+            "iOS Developer",
+            "Mobile Developer"
+        ]
+    },
+    "109": {
+        "name": "Nabil Sahraoui",
+        "skills": [
+            "Journalism",
+            "Writing & Editing",
+            "Interviewing Skills",
+            "Curiosity",
+            "Communication"
+        ],
+        "Years of Experience": "8",
+        "salary_range": "80000 - 105000 DZD",
+        "preferred_locations": [
+            "Algiers",
+            "Constantine"
+        ],
+        "desired_jobs": [
+            "Journalist",
+            "Reporter",
+            "Editor"
+        ]
+    },
+    "110": {
+        "name": "Malika Djebbar",
+        "skills": [
+            "Librarianship",
+            "Cataloging",
+            "Information Retrieval",
+            "User Assistance",
+            "Organizational Skills"
+        ],
+        "Years of Experience": "4",
+        "salary_range": "55000 - 70000 DZD",
+        "preferred_locations": [
+            "Algiers",
+            "Setif"
+        ],
+        "desired_jobs": [
+            "Librarian",
+            "Archivist Assistant"
+        ]
+    },
+    "111": {
+        "name": "Reda Medjkoune",
+        "skills": [
+            "Chemical Engineering",
+            "Process Simulation",
+            "Safety Management",
+            "Analytical Skills",
+            "Problem Solving"
+        ],
+        "Years of Experience": "13",
+        "salary_range": "170000 - 220000 DZD",
+        "preferred_locations": [
+            "Skikda",
+            "Arzew",
+            "Hassi Messaoud"
+        ],
+        "desired_jobs": [
+            "Chemical Engineer",
+            "Process Engineer"
+        ]
+    },
+    "112": {
+        "name": "Imane Bougherara",
+        "skills": [
+            "Social Work",
+            "Counseling",
+            "Case Management",
+            "Empathy",
+            "Communication"
+        ],
+        "Years of Experience": "7",
+        "salary_range": "65000 - 85000 DZD",
+        "preferred_locations": [
+            "Constantine",
+            "Algiers",
+            "Setif"
+        ],
+        "desired_jobs": [
+            "Social Worker",
+            "Case Manager"
+        ]
+    },
+    "113": {
+        "name": "Mourad Bencherif",
+        "skills": [
+            "Logistics Management",
+            "Warehouse Operations",
+            "Transportation",
+            "Planning",
+            "Leadership"
+        ],
+        "Years of Experience": "11",
+        "salary_range": "125000 - 160000 DZD",
+        "preferred_locations": [
+            "Algiers (Port)",
+            "Oran"
+        ],
+        "desired_jobs": [
+            "Logistics Manager",
+            "Warehouse Manager"
+        ]
+    },
+    "114": {
+        "name": "Assia Ould Kaddour",
+        "skills": [
+            "Public Relations",
+            "Media Relations",
+            "Writing Skills",
+            "Event Coordination",
+            "Communication"
+        ],
+        "Years of Experience": "8",
+        "salary_range": "100000 - 130000 DZD",
+        "preferred_locations": [
+            "Algiers",
+            "Constantine"
+        ],
+        "desired_jobs": [
+            "PR Specialist",
+            "Communications Officer"
+        ]
+    },
+    "115": {
+        "name": "Khaled Zermane",
+        "skills": [
+            "Photography",
+            "Photo Editing (Lightroom/Photoshop)",
+            "Creativity",
+            "Attention to Detail"
+        ],
+        "Years of Experience": "6",
+        "salary_range": "70000 - 90000 DZD",
+        "preferred_locations": [
+            "Tizi Ouzou",
+            "Algiers"
+        ],
+        "desired_jobs": [
+            "Photographer",
+            "Photo Editor"
+        ]
+    },
+    "116": {
+        "name": "Djamila Bouakkaz",
+        "skills": [
+            "Teaching (Mathematics)",
+            "Lesson Planning",
+            "Student Assessment",
+            "Patience",
+            "Clarity"
+        ],
+        "Years of Experience": "10",
+        "salary_range": "80000 - 100000 DZD",
+        "preferred_locations": [
+            "Batna",
+            "Setif",
+            "Constantine"
+        ],
+        "desired_jobs": [
+            "Mathematics Teacher"
+        ]
+    },
+    "117": {
+        "name": "Tarek Larbi",
+        "skills": [
+            "Agriculture",
+            "Crop Management",
+            "Irrigation",
+            "Problem Solving",
+            "Adaptability"
+        ],
+        "Years of Experience": "12",
+        "salary_range": "95000 - 125000 DZD",
+        "preferred_locations": [
+            "Mascara",
+            "Chlef",
+            "Relizane"
+        ],
+        "desired_jobs": [
+            "Agricultural Engineer",
+            "Farm Manager"
+        ]
+    },
+    "118": {
+        "name": "Hanane Khelil",
+        "skills": [
+            "Interior Design",
+            "AutoCAD",
+            "Space Planning",
+            "Creativity",
+            "Client Communication"
+        ],
+        "Years of Experience": "5",
+        "salary_range": "80000 - 105000 DZD",
+        "preferred_locations": [
+            "Algiers",
+            "Oran"
+        ],
+        "desired_jobs": [
+            "Interior Designer",
+            "Decorator"
+        ]
+    },
+    "119": {
+        "name": "Sofiane Benyahia",
+        "skills": [
+            "Cyber Security",
+            "Penetration Testing",
+            "Risk Assessment",
+            "Analytical Skills",
+            "Ethical Mindset"
+        ],
+        "Years of Experience": "9",
+        "salary_range": "150000 - 195000 DZD",
+        "preferred_locations": [
+            "Algiers",
+            "Setif"
+        ],
+        "desired_jobs": [
+            "Cyber Security Analyst",
+            "Penetration Tester"
+        ]
+    },
+    "120": {
+        "name": "Yasmina Boudiaf",
+        "skills": [
+            "Psychology",
+            "Clinical Assessment",
+            "Therapy Techniques",
+            "Empathy",
+            "Confidentiality"
+        ],
+        "Years of Experience": "7",
+        "salary_range": "90000 - 115000 DZD",
+        "preferred_locations": [
+            "Algiers",
+            "Blida",
+            "Oran"
+        ],
+        "desired_jobs": [
+            "Psychologist",
+            "Therapist"
+        ]
+    },
+    "121": {
+        "name": "Abderrahmane Brahimi",
+        "skills": [
+            "Geology",
+            "Seismic Interpretation",
+            "Well Logging",
+            "Analytical Skills",
+            "Field Work Ability"
+        ],
+        "Years of Experience": "11",
+        "salary_range": "160000 - 210000 DZD",
+        "preferred_locations": [
+            "Hassi Messaoud",
+            "Algiers",
+            "Boumerdes"
+        ],
+        "desired_jobs": [
+            "Geologist",
+            "Geophysicist"
+        ]
+    },
+    "122": {
+        "name": "Ryma Benmoussa",
+        "skills": [
+            "Office Management",
+            "Coordination",
+            "Supervision",
+            "Organizational Skills",
+            "Problem Solving"
+        ],
+        "Years of Experience": "14",
+        "salary_range": "115000 - 145000 DZD",
+        "preferred_locations": [
+            "Algiers",
+            "Constantine"
+        ],
+        "desired_jobs": [
+            "Office Manager",
+            "Administrative Manager"
+        ]
+    },
+    "123": {
+        "name": "Mehdi Abdi",
+        "skills": [
+            "Chef",
+            "Cuisine (Algerian/Mediterranean)",
+            "Menu Planning",
+            "Kitchen Management",
+            "Creativity",
+            "Leadership"
+        ],
+        "Years of Experience": "10",
+        "salary_range": "100000 - 130000 DZD",
+        "preferred_locations": [
+            "Algiers",
+            "Oran",
+            "Annaba"
+        ],
+        "desired_jobs": [
+            "Chef",
+            "Sous Chef"
+        ]
+    },
+    "124": {
+        "name": "Chahinez Djoudi",
+        "skills": [
+            "Frontend Development",
+            "Vue.js",
+            "JavaScript",
+            "HTML/CSS",
+            "Problem Solving",
+            "Collaboration"
+        ],
+        "Years of Experience": "4",
+        "salary_range": "75000 - 100000 DZD",
+        "preferred_locations": [
+            "Setif",
+            "Algiers"
+        ],
+        "desired_jobs": [
+            "Frontend Developer",
+            "Web Developer"
+        ]
+    },
+    "125": {
+        "name": "Hichem Zitouni",
+        "skills": [
+            "Construction Management",
+            "Site Supervision",
+            "Budgeting",
+            "Leadership",
+            "Decision Making"
+        ],
+        "Years of Experience": "15",
+        "salary_range": "190000 - 250000 DZD",
+        "preferred_locations": [
+            "Algiers",
+            "Oran",
+            "Annaba"
+        ],
+        "desired_jobs": [
+            "Construction Manager",
+            "Project Director (Construction)"
+        ]
+    },
+    "126": {
+        "name": "Sabrina Azzouz",
+        "skills": [
+            "Telecommunications",
+            "Network Planning",
+            "RF Optimization",
+            "Analytical Skills",
+            "Teamwork"
+        ],
+        "Years of Experience": "8",
+        "salary_range": "125000 - 160000 DZD",
+        "preferred_locations": [
+            "Algiers",
+            "Oran",
+            "Constantine"
+        ],
+        "desired_jobs": [
+            "Telecom Engineer",
+            "RF Engineer"
+        ]
+    },
+    "127": {
+        "name": "Zakaria Fekih",
+        "skills": [
+            "Financial Analysis",
+            "Modeling",
+            "Valuation",
+            "Excel",
+            "Attention to Detail",
+            "Critical Thinking"
+        ],
+        "Years of Experience": "6",
+        "salary_range": "105000 - 140000 DZD",
+        "preferred_locations": [
+            "Algiers",
+            "Setif"
+        ],
+        "desired_jobs": [
+            "Financial Analyst",
+            "Investment Analyst"
+        ]
+    },
+    "128": {
+        "name": "Nawel Kaci",
+        "skills": [
+            "Biochemistry",
+            "Laboratory Techniques",
+            "Quality Control",
+            "Analytical Skills",
+            "Methodical Approach"
+        ],
+        "Years of Experience": "5",
+        "salary_range": "75000 - 95000 DZD",
+        "preferred_locations": [
+            "Constantine",
+            "Algiers"
+        ],
+        "desired_jobs": [
+            "Biochemist",
+            "Lab Technician"
+        ]
+    },
+    "129": {
+        "name": "Rafik Boukerche",
+        "skills": [
+            "System Administration",
+            "Linux",
+            "Windows Server",
+            "Virtualization",
+            "Troubleshooting",
+            "Reliability"
+        ],
+        "Years of Experience": "9",
+        "salary_range": "115000 - 145000 DZD",
+        "preferred_locations": [
+            "Algiers",
+            "Oran",
+            "Setif"
+        ],
+        "desired_jobs": [
+            "System Administrator",
+            "IT Administrator"
+        ]
+    },
+    "130": {
+        "name": "Manel Bouregaa",
+        "skills": [
+            "Market Research",
+            "Survey Design",
+            "Data Analysis (SPSS)",
+            "Reporting",
+            "Analytical Skills"
+        ],
+        "Years of Experience": "7",
+        "salary_range": "90000 - 115000 DZD",
+        "preferred_locations": [
+            "Algiers",
+            "Oran"
+        ],
+        "desired_jobs": [
+            "Market Research Analyst"
+        ]
+    },
+    "131": {
+        "name": "Ilyes Benamar",
+        "skills": [
+            "Plumbing",
+            "Installation & Repair",
+            "Blueprint Reading",
+            "Problem Solving",
+            "Dependability"
+        ],
+        "Years of Experience": "14",
+        "salary_range": "85000 - 110000 DZD",
+        "preferred_locations": [
+            "Setif",
+            "El Eulma",
+            "Constantine"
+        ],
+        "desired_jobs": [
+            "Plumber",
+            "Maintenance Technician"
+        ]
+    },
+    "132": {
+        "name": "Bahia Mahfoud",
+        "skills": [
+            "UX Research",
+            "User Interviews",
+            "Usability Testing",
+            "Empathy",
+            "Analytical Skills",
+            "Communication"
+        ],
+        "Years of Experience": "6",
+        "salary_range": "100000 - 130000 DZD",
+        "preferred_locations": [
+            "Algiers",
+            "Oran"
+        ],
+        "desired_jobs": [
+            "UX Researcher",
+            "Usability Analyst"
+        ]
+    },
+    "133": {
+        "name": "Aymen Bouzid",
+        "skills": [
+            "Full Stack Development",
+            "Python/Django",
+            "React/Node",
+            "Databases",
+            "Problem Solving",
+            "Adaptability"
+        ],
+        "Years of Experience": "8",
+        "salary_range": "135000 - 175000 DZD",
+        "preferred_locations": [
+            "Algiers",
+            "Setif",
+            "Tizi Ouzou"
+        ],
+        "desired_jobs": [
+            "Full Stack Developer",
+            "Software Engineer"
+        ]
+    },
+    "134": {
+        "name": "Lamia Ghezzal",
+        "skills": [
+            "Executive Assistance",
+            "Calendar Management",
+            "Travel Coordination",
+            "Discretion",
+            "Proactivity"
+        ],
+        "Years of Experience": "11",
+        "salary_range": "95000 - 125000 DZD",
+        "preferred_locations": [
+            "Algiers",
+            "Oran"
+        ],
+        "desired_jobs": [
+            "Executive Assistant",
+            "Personal Assistant"
+        ]
+    },
+    "135": {
+        "name": "Said Allioui",
+        "skills": [
+            "Electrician",
+            "Wiring Installation",
+            "Troubleshooting",
+            "Maintenance",
+            "Safety Conscious"
+        ],
+        "Years of Experience": "13",
+        "salary_range": "90000 - 115000 DZD",
+        "preferred_locations": [
+            "Oran",
+            "Algiers",
+            "Mostaganem"
+        ],
+        "desired_jobs": [
+            "Electrician",
+            "Maintenance Electrician"
+        ]
+    },
+    "136": {
+        "name": "Rym Benali",
+        "skills": [
+            "Teaching (French)",
+            "Language Instruction",
+            "Pedagogy",
+            "Communication",
+            "Cultural Awareness"
+        ],
+        "Years of Experience": "9",
+        "salary_range": "75000 - 95000 DZD",
+        "preferred_locations": [
+            "Tizi Ouzou",
+            "Algiers",
+            "Bejaia"
+        ],
+        "desired_jobs": [
+            "French Teacher",
+            "FLE Instructor"
+        ]
+    },
+    "137": {
+        "name": "Sami Belkacemi",
+        "skills": [
+            "Cloud Architecture",
+            "AWS/Azure",
+            "Solution Design",
+            "Strategic Thinking",
+            "Communication"
+        ],
+        "Years of Experience": "12",
+        "salary_range": "200000 - 260000 DZD",
+        "preferred_locations": [
+            "Algiers",
+            "Oran",
+            "Setif"
+        ],
+        "desired_jobs": [
+            "Cloud Architect",
+            "Solutions Architect"
+        ]
+    },
+    "138": {
+        "name": "Faiza Chergui",
+        "skills": [
+            "Nutritionist",
+            "Diet Planning",
+            "Counseling",
+            "Health Education",
+            "Empathy"
+        ],
+        "Years of Experience": "6",
+        "salary_range": "70000 - 90000 DZD",
+        "preferred_locations": [
+            "Algiers",
+            "Constantine",
+            "Setif"
+        ],
+        "desired_jobs": [
+            "Nutritionist",
+            "Dietitian"
+        ]
+    },
+    "139": {
+        "name": "Fouad Zermane",
+        "skills": [
+            "Game Development",
+            "Unity",
+            "C#",
+            "Game Design Principles",
+            "Creativity",
+            "Problem Solving"
+        ],
+        "Years of Experience": "5",
+        "salary_range": "95000 - 125000 DZD",
+        "preferred_locations": [
+            "Algiers",
+            "Oran"
+        ],
+        "desired_jobs": [
+            "Game Developer",
+            "Unity Developer"
+        ]
+    },
+    "140": {
+        "name": "Nacera Hassani",
+        "skills": [
+            "Chemical Analysis",
+            "HPLC/GC",
+            "Quality Control",
+            "Methodical Approach",
+            "Accuracy"
+        ],
+        "Years of Experience": "7",
+        "salary_range": "90000 - 115000 DZD",
+        "preferred_locations": [
+            "Skikda",
+            "Annaba",
+            "Constantine"
+        ],
+        "desired_jobs": [
+            "Chemical Analyst",
+            "QC Chemist"
+        ]
+    },
+    "141": {
+        "name": "Hakim Merzoug",
+        "skills": [
+            "Data Engineering",
+            "ETL",
+            "Big Data (Spark/Hadoop)",
+            "SQL",
+            "Python",
+            "Problem Solving"
+        ],
+        "Years of Experience": "8",
+        "salary_range": "135000 - 170000 DZD",
+        "preferred_locations": [
+            "Algiers",
+            "Setif"
+        ],
+        "desired_jobs": [
+            "Data Engineer",
+            "Big Data Developer"
+        ]
+    },
+    "142": {
+        "name": "Wafa Zeroual",
+        "skills": [
+            "Travel Agent",
+            "Booking Systems",
+            "Itinerary Planning",
+            "Customer Service",
+            "Sales Skills"
+        ],
+        "Years of Experience": "9",
+        "salary_range": "65000 - 85000 DZD",
+        "preferred_locations": [
+            "Algiers",
+            "Oran",
+            "Annaba"
+        ],
+        "desired_jobs": [
+            "Travel Agent",
+            "Tour Consultant"
+        ]
+    },
+    "143": {
+        "name": "Nassim Benayoun",
+        "skills": [
+            "HVAC Technician",
+            "Installation",
+            "Maintenance",
+            "Troubleshooting",
+            "Customer Interaction"
+        ],
+        "Years of Experience": "10",
+        "salary_range": "80000 - 105000 DZD",
+        "preferred_locations": [
+            "Algiers",
+            "Blida",
+            "Setif"
+        ],
+        "desired_jobs": [
+            "HVAC Technician",
+            "Refrigeration Technician"
+        ]
+    },
+    "144": {
+        "name": "Katia Laroussi",
+        "skills": [
+            "Carpentry",
+            "Woodworking",
+            "Furniture Design",
+            "Attention to Detail",
+            "Craftsmanship"
+        ],
+        "Years of Experience": "18",
+        "salary_range": "85000 - 110000 DZD",
+        "preferred_locations": [
+            "Constantine",
+            "Setif",
+            "Batna"
+        ],
+        "desired_jobs": [
+            "Carpenter",
+            "Cabinet Maker"
+        ]
+    },
+    "145": {
+        "name": "Issam Diallo",
+        "skills": [
+            "Administrative Management",
+            "Supervision",
+            "Process Improvement",
+            "Organization",
+            "Leadership"
+        ],
+        "Years of Experience": "16",
+        "salary_range": "120000 - 160000 DZD",
+        "preferred_locations": [
+            "Algiers",
+            "Oran"
+        ],
+        "desired_jobs": [
+            "Administrative Manager",
+            "Office Director"
+        ]
+    },
+    "146": {
+        "name": "Lynda Maouche",
+        "skills": [
+            "Sales",
+            "Account Management",
+            "Relationship Building",
+            "Communication",
+            "Persistence"
+        ],
+        "Years of Experience": "5",
+        "salary_range": "75000 - 100000 DZD",
+        "preferred_locations": [
+            "Oran",
+            "Algiers",
+            "Setif"
+        ],
+        "desired_jobs": [
+            "Account Manager",
+            "Sales Executive"
+        ]
+    },
+    "147": {
+        "name": "Mustapha Abada",
+        "skills": [
+            "Biomedical Engineering",
+            "Medical Device Maintenance",
+            "Troubleshooting",
+            "Technical Skills",
+            "Problem Solving"
+        ],
+        "Years of Experience": "4",
+        "salary_range": "90000 - 115000 DZD",
+        "preferred_locations": [
+            "Algiers",
+            "Constantine",
+            "Setif"
+        ],
+        "desired_jobs": [
+            "Biomedical Engineer",
+            "Field Service Engineer"
+        ]
+    },
+    "148": {
+        "name": "Hanane Bouhafs",
+        "skills": [
+            "Logistics Coordination",
+            "Shipping Documentation",
+            "WMS",
+            "Communication",
+            "Organizational Skills"
+        ],
+        "Years of Experience": "7",
+        "salary_range": "95000 - 120000 DZD",
+        "preferred_locations": [
+            "Algiers",
+            "Oran",
+            "Skikda"
+        ],
+        "desired_jobs": [
+            "Logistics Coordinator",
+            "Transport Planner"
+        ]
+    },
+    "149": {
+        "name": "Yassine Dridi",
+        "skills": [
+            "Graphic Design",
+            "Branding",
+            "Adobe Creative Suite",
+            "Creativity",
+            "Adaptability"
+        ],
+        "Years of Experience": "3",
+        "salary_range": "65000 - 80000 DZD",
+        "preferred_locations": [
+            "Setif",
+            "Algiers",
+            "El Eulma"
+        ],
+        "desired_jobs": [
+            "Graphic Designer",
+            "Visual Designer"
+        ]
+    },
+    "150": {
+        "name": "Dounia Kerbouche",
+        "skills": [
+            "Machine Operation",
+            "Quality Control",
+            "Safety Awareness",
+            "Reliability",
+            "Teamwork"
+        ],
+        "Years of Experience": "9",
+        "salary_range": "70000 - 90000 DZD",
+        "preferred_locations": [
+            "Constantine",
+            "Batna",
+            "Setif",
+            "El Eulma"
+        ],
+        "desired_jobs": [
+            "Machine Operator",
+            "Production Worker"
+        ]
+    },
+    "151": {
+        "name": "Salim Benabdallah",
+        "skills": [
+            "Financial Control",
+            "Budgeting",
+            "Reporting",
+            "Analysis",
+            "Leadership",
+            "Strategic Thinking"
+        ],
+        "Years of Experience": "14",
+        "salary_range": "200000 - 260000 DZD",
+        "preferred_locations": [
+            "Algiers",
+            "Oran"
+        ],
+        "desired_jobs": [
+            "Financial Controller",
+            "Finance Director"
+        ]
+    },
+    "152": {
+        "name": "Rima Megherbi",
+        "skills": [
+            "Python Development",
+            "Django/Flask",
+            "APIs",
+            "Databases",
+            "Logical Thinking",
+            "Collaboration"
+        ],
+        "Years of Experience": "6",
+        "salary_range": "115000 - 150000 DZD",
+        "preferred_locations": [
+            "Algiers",
+            "Tizi Ouzou",
+            "Bejaia"
+        ],
+        "desired_jobs": [
+            "Python Developer",
+            "Backend Engineer"
+        ]
+    },
+    "153": {
+        "name": "Akram Talbi",
+        "skills": [
+            "Customer Service Management",
+            "Team Leadership",
+            "Training",
+            "Conflict Resolution",
+            "Communication"
+        ],
+        "Years of Experience": "10",
+        "salary_range": "125000 - 160000 DZD",
+        "preferred_locations": [
+            "Algiers",
+            "Oran",
+            "Constantine"
+        ],
+        "desired_jobs": [
+            "Customer Service Manager",
+            "Call Center Manager"
+        ]
+    },
+    "154": {
+        "name": "Meriem Aggoune",
+        "skills": [
+            "Instrumentation",
+            "Calibration",
+            "PLC Troubleshooting",
+            "Attention to Detail",
+            "Problem Solving"
+        ],
+        "Years of Experience": "11",
+        "salary_range": "105000 - 135000 DZD",
+        "preferred_locations": [
+            "Hassi Messaoud",
+            "Skikda",
+            "Arzew"
+        ],
+        "desired_jobs": [
+            "Instrumentation Technician",
+            "Control Technician"
+        ]
+    },
+    "155": {
+        "name": "Lotfi Belkacem",
+        "skills": [
+            "Human Resources",
+            "Recruitment",
+            "Onboarding",
+            "Employee Relations",
+            "Communication",
+            "Algerian Labor Law"
+        ],
+        "Years of Experience": "5",
+        "salary_range": "90000 - 115000 DZD",
+        "preferred_locations": [
+            "Oran",
+            "Algiers",
+            "Tlemcen"
+        ],
+        "desired_jobs": [
+            "HR Generalist",
+            "Recruiter"
+        ]
+    },
+    "156": {
+        "name": "Houria Remache",
+        "skills": [
+            "Marketing Coordination",
+            "Social Media",
+            "Content Creation",
+            "Organizational Skills",
+            "Creativity"
+        ],
+        "Years of Experience": "3",
+        "salary_range": "70000 - 90000 DZD",
+        "preferred_locations": [
+            "Algiers",
+            "Blida"
+        ],
+        "desired_jobs": [
+            "Marketing Coordinator",
+            "Digital Marketing Assistant"
+        ]
+    },
+    "157": {
+        "name": "Tarek Hamdani",
+        "skills": [
+            "Research Support",
+            "Data Collection",
+            "Literature Review",
+            "Organizational Skills",
+            "Curiosity"
+        ],
+        "Years of Experience": "1",
+        "salary_range": "50000 - 65000 DZD",
+        "preferred_locations": [
+            "Constantine",
+            "Algiers"
+        ],
+        "desired_jobs": [
+            "Research Assistant",
+            "Lab Assistant"
+        ]
+    },
+    "158": {
+        "name": "Nacira Boutaleb",
+        "skills": [
+            "Civil Engineering (Roads)",
+            "AutoCAD Civil 3D",
+            "Site Management",
+            "Quality Control",
+            "Problem Solving"
+        ],
+        "Years of Experience": "9",
+        "salary_range": "135000 - 170000 DZD",
+        "preferred_locations": [
+            "Setif",
+            "Algiers",
+            "Bordj Bou Arreridj"
+        ],
+        "desired_jobs": [
+            "Civil Engineer",
+            "Roads Engineer",
+            "Site Engineer"
+        ]
+    },
+    "159": {
+        "name": "Ramzi Bencheikh",
+        "skills": [
+            "Accounting",
+            "Accounts Payable/Receivable",
+            "Reconciliation",
+            "Excel",
+            "Accuracy"
+        ],
+        "Years of Experience": "6",
+        "salary_range": "85000 - 105000 DZD",
+        "preferred_locations": [
+            "Batna",
+            "Constantine",
+            "Biskra"
+        ],
+        "desired_jobs": [
+            "Accountant",
+            "Finance Officer"
+        ]
+    },
+    "160": {
+        "name": "Wissam Zeghdoud",
+        "skills": [
+            "Network Administration",
+            "Windows Server",
+            "Active Directory",
+            "Troubleshooting",
+            "Reliability"
+        ],
+        "Years of Experience": "7",
+        "salary_range": "100000 - 125000 DZD",
+        "preferred_locations": [
+            "Annaba",
+            "Skikda",
+            "Guelma"
+        ],
+        "desired_jobs": [
+            "Network Administrator",
+            "System Administrator"
+        ]
+    },
+    "161": {
+        "name": "Lina Laib",
+        "skills": [
+            "Translation (French/Arabic)",
+            "Editing",
+            "Proofreading",
+            "Linguistic Skills",
+            "Cultural Nuance"
+        ],
+        "Years of Experience": "4",
+        "salary_range": "60000 - 75000 DZD",
+        "preferred_locations": [
+            "Tizi Ouzou",
+            "Algiers"
+        ],
+        "desired_jobs": [
+            "Translator",
+            "Reviser"
+        ]
+    },
+    "162": {
+        "name": "Hicham Chennouf",
+        "skills": [
+            "Software Testing",
+            "Manual Testing",
+            "Test Case Design",
+            "Bug Reporting",
+            "Attention to Detail"
+        ],
+        "Years of Experience": "3",
+        "salary_range": "70000 - 90000 DZD",
+        "preferred_locations": [
+            "Algiers",
+            "Oran",
+            "Setif"
+        ],
+        "desired_jobs": [
+            "Software Tester",
+            "QA Analyst"
+        ]
+    },
+    "163": {
+        "name": "Soraya Gacemi",
+        "skills": [
+            "Project Coordination",
+            "Scheduling",
+            "Documentation",
+            "Communication",
+            "Organizational Skills"
+        ],
+        "Years of Experience": "2",
+        "salary_range": "60000 - 75000 DZD",
+        "preferred_locations": [
+            "Algiers",
+            "Constantine"
+        ],
+        "desired_jobs": [
+            "Project Coordinator",
+            "Project Assistant"
+        ]
+    },
+    "164": {
+        "name": "Fateh Belkoni",
+        "skills": [
+            "Mechanical Maintenance",
+            "Troubleshooting",
+            "Hydraulics/Pneumatics",
+            "Technical Skills",
+            "Safety Focus"
+        ],
+        "Years of Experience": "12",
+        "salary_range": "90000 - 115000 DZD",
+        "preferred_locations": [
+            "Oran",
+            "Arzew",
+            "Mostaganem"
+        ],
+        "desired_jobs": [
+            "Mechanical Technician",
+            "Maintenance Fitter"
+        ]
+    },
+    "165": {
+        "name": "Ryma Bouzid",
+        "skills": [
+            "Data Analysis",
+            "SQL",
+            "Excel",
+            "Data Visualization",
+            "Analytical Thinking",
+            "Communication"
+        ],
+        "Years of Experience": "5",
+        "salary_range": "95000 - 120000 DZD",
+        "preferred_locations": [
+            "Algiers",
+            "Setif",
+            "Constantine"
+        ],
+        "desired_jobs": [
+            "Data Analyst",
+            "Business Analyst"
+        ]
+    },
+    "166": {
+        "name": "Nabil Mansouri",
+        "skills": [
+            "Operations Supervision",
+            "Team Management",
+            "Workflow Optimization",
+            "Problem Solving",
+            "Leadership"
+        ],
+        "Years of Experience": "9",
+        "salary_range": "115000 - 145000 DZD",
+        "preferred_locations": [
+            "Algiers",
+            "Blida",
+            "Setif"
+        ],
+        "desired_jobs": [
+            "Operations Supervisor",
+            "Production Supervisor"
+        ]
+    },
+    "167": {
+        "name": "Malika Djelloul",
+        "skills": [
+            "Pharmacy Assistance",
+            "Dispensing Support",
+            "Inventory",
+            "Customer Service",
+            "Accuracy"
+        ],
+        "Years of Experience": "3",
+        "salary_range": "55000 - 70000 DZD",
+        "preferred_locations": [
+            "Constantine",
+            "Setif",
+            "El Eulma"
+        ],
+        "desired_jobs": [
+            "Pharmacy Assistant",
+            "Pharmacy Technician"
+        ]
+    },
+    "168": {
+        "name": "Karim Belhadj",
+        "skills": [
+            "DevOps Engineering",
+            "CI/CD",
+            "Docker",
+            "Cloud Platforms",
+            "Scripting",
+            "Automation"
+        ],
+        "Years of Experience": "7",
+        "salary_range": "135000 - 175000 DZD",
+        "preferred_locations": [
+            "Algiers",
+            "Oran",
+            "Setif"
+        ],
+        "desired_jobs": [
+            "DevOps Engineer",
+            "SRE"
+        ]
+    },
+    "169": {
+        "name": "Fatiha Hamdi",
+        "skills": [
+            "Teaching (Secondary)",
+            "Subject Matter Expertise",
+            "Lesson Delivery",
+            "Student Motivation",
+            "Communication"
+        ],
+        "Years of Experience": "8",
+        "salary_range": "70000 - 85000 DZD",
+        "preferred_locations": [
+            "Bejaia",
+            "Tizi Ouzou",
+            "Setif"
+        ],
+        "desired_jobs": [
+            "Secondary School Teacher"
+        ]
+    },
+    "170": {
+        "name": "Said Bencherif",
+        "skills": [
+            "Security",
+            "Surveillance",
+            "Access Control",
+            "Reporting",
+            "Vigilance",
+            "Reliability"
+        ],
+        "Years of Experience": "6",
+        "salary_range": "45000 - 60000 DZD",
+        "preferred_locations": [
+            "Algiers",
+            "Oran",
+            "Constantine",
+            "Setif"
+        ],
+        "desired_jobs": [
+            "Security Guard",
+            "Patrol Officer"
+        ]
+    },
+    "171": {
+        "name": "Imane Lounici",
+        "skills": [
+            "UI Design",
+            "Wireframing",
+            "Prototyping Tools (Figma)",
+            "Visual Design",
+            "Creativity",
+            "Collaboration"
+        ],
+        "Years of Experience": "4",
+        "salary_range": "80000 - 105000 DZD",
+        "preferred_locations": [
+            "Algiers",
+            "Oran"
+        ],
+        "desired_jobs": [
+            "UI Designer",
+            "Product Designer"
+        ]
+    },
+    "172": {
+        "name": "Abderrahim Zerhouni",
+        "skills": [
+            "Electrical Engineering (Power)",
+            "Distribution Systems",
+            "Protection",
+            "AutoCAD Electrical",
+            "Analytical Skills"
+        ],
+        "Years of Experience": "10",
+        "salary_range": "145000 - 185000 DZD",
+        "preferred_locations": [
+            "Algiers",
+            "Annaba",
+            "Oran"
+        ],
+        "desired_jobs": [
+            "Electrical Engineer",
+            "Power Systems Engineer"
+        ]
+    },
+    "173": {
+        "name": "Chahrazed Ait Ali",
+        "skills": [
+            "Purchasing Support",
+            "Order Processing",
+            "Vendor Communication",
+            "Record Keeping",
+            "Organizational Skills"
+        ],
+        "Years of Experience": "3",
+        "salary_range": "60000 - 75000 DZD",
+        "preferred_locations": [
+            "Setif",
+            "Algiers",
+            "El Eulma"
+        ],
+        "desired_jobs": [
+            "Purchasing Assistant",
+            "Procurement Clerk"
+        ]
+    },
+    "174": {
+        "name": "Hamza Bouchema",
+        "skills": [
+            "Full Stack Development",
+            "JavaScript (Node/React)",
+            "Databases",
+            "APIs",
+            "Problem Solving",
+            "Continuous Learning"
+        ],
+        "Years of Experience": "5",
+        "salary_range": "105000 - 140000 DZD",
+        "preferred_locations": [
+            "Algiers",
+            "Constantine",
+            "Setif"
+        ],
+        "desired_jobs": [
+            "Full Stack Developer",
+            "Software Engineer"
+        ]
+    },
+    "175": {
+        "name": "Nawal Ziani",
+        "skills": [
+            "Content Management",
+            "SEO",
+            "Editorial Planning",
+            "CMS (WordPress)",
+            "Writing Skills",
+            "Organization"
+        ],
+        "Years of Experience": "7",
+        "salary_range": "100000 - 125000 DZD",
+        "preferred_locations": [
+            "Algiers",
+            "Oran",
+            "Tizi Ouzou"
+        ],
+        "desired_jobs": [
+            "Content Manager",
+            "Web Editor"
+        ]
+    },
+    "176": {
+        "name": "Sofiane Kaddour",
+        "skills": [
+            "Help Desk Support",
+            "Troubleshooting",
+            "Active Directory",
+            "Ticketing Systems",
+            "Customer Service",
+            "Patience"
+        ],
+        "Years of Experience": "2",
+        "salary_range": "55000 - 70000 DZD",
+        "preferred_locations": [
+            "Oran",
+            "Algiers"
+        ],
+        "desired_jobs": [
+            "Help Desk Technician",
+            "IT Support"
+        ]
+    },
+    "177": {
+        "name": "Rania Mahieddine",
+        "skills": [
+            "Architectural Drafting",
+            "AutoCAD",
+            "Technical Drawings",
+            "Attention to Detail",
+            "Collaboration"
+        ],
+        "Years of Experience": "6",
+        "salary_range": "75000 - 95000 DZD",
+        "preferred_locations": [
+            "Constantine",
+            "Algiers",
+            "Setif"
+        ],
+        "desired_jobs": [
+            "Architectural Draftsman",
+            "CAD Technician"
+        ]
+    },
+    "178": {
+        "name": "Abdelaziz Gherbi",
+        "skills": [
+            "Sales Management",
+            "Team Leadership",
+            "Strategy",
+            "Negotiation",
+            "Market Knowledge",
+            "Results-Oriented"
+        ],
+        "Years of Experience": "13",
+        "salary_range": "180000 - 235000 DZD",
+        "preferred_locations": [
+            "Algiers",
+            "Oran",
+            "Constantine"
+        ],
+        "desired_jobs": [
+            "Sales Director",
+            "Head of Sales"
+        ]
+    },
+    "179": {
+        "name": "Karima Belkoni",
+        "skills": [
+            "Medical Administration",
+            "Scheduling",
+            "Patient Records",
+            "Medical Terminology",
+            "Communication",
+            "Confidentiality"
+        ],
+        "Years of Experience": "5",
+        "salary_range": "60000 - 75000 DZD",
+        "preferred_locations": [
+            "Algiers",
+            "Blida",
+            "Oran"
+        ],
+        "desired_jobs": [
+            "Medical Secretary",
+            "Clinic Administrator"
+        ]
+    },
+    "180": {
+        "name": "Yacine Fares",
+        "skills": [
+            "Mobile Development (Cross-Platform)",
+            "React Native/Flutter",
+            "API Integration",
+            "Problem Solving",
+            "Adaptability"
+        ],
+        "Years of Experience": "4",
+        "salary_range": "95000 - 125000 DZD",
+        "preferred_locations": [
+            "Setif",
+            "Algiers",
+            "Constantine"
+        ],
+        "desired_jobs": [
+            "Mobile Developer",
+            "Cross-Platform Developer"
+        ]
+    },
+    "181": {
+        "name": "Meriem Hadjadj",
+        "skills": [
+            "Quality Management",
+            "ISO Standards",
+            "Auditing",
+            "Process Improvement",
+            "Leadership",
+            "Analytical Skills"
+        ],
+        "Years of Experience": "11",
+        "salary_range": "150000 - 190000 DZD",
+        "preferred_locations": [
+            "Algiers",
+            "Setif",
+            "Oran"
+        ],
+        "desired_jobs": [
+            "Quality Manager",
+            "QA Manager"
+        ]
+    },
+    "182": {
+        "name": "Lotfi Benmouhoub",
+        "skills": [
+            "Warehouse Operations",
+            "Loading/Unloading",
+            "Inventory",
+            "Forklift Operation",
+            "Teamwork",
+            "Reliability"
+        ],
+        "Years of Experience": "4",
+        "salary_range": "50000 - 65000 DZD",
+        "preferred_locations": [
+            "Algiers",
+            "Oran",
+            "Setif",
+            "El Eulma"
+        ],
+        "desired_jobs": [
+            "Warehouse Worker",
+            "Forklift Operator"
+        ]
+    },
+    "183": {
+        "name": "Houria Boualia",
+        "skills": [
+            "Legal Assistance",
+            "Document Preparation",
+            "Case Management",
+            "Research Support",
+            "Organization",
+            "Discretion"
+        ],
+        "Years of Experience": "7",
+        "salary_range": "80000 - 100000 DZD",
+        "preferred_locations": [
+            "Algiers",
+            "Oran",
+            "Constantine"
+        ],
+        "desired_jobs": [
+            "Legal Assistant",
+            "Paralegal"
+        ]
+    },
+    "184": {
+        "name": "Tarek Hamlaoui",
+        "skills": [
+            "Geotechnical Engineering",
+            "Soil Analysis",
+            "Foundation Design",
+            "Site Investigation",
+            "Report Writing",
+            "Problem Solving"
+        ],
+        "Years of Experience": "8",
+        "salary_range": "125000 - 160000 DZD",
+        "preferred_locations": [
+            "Algiers",
+            "Constantine",
+            "Oran"
+        ],
+        "desired_jobs": [
+            "Geotechnical Engineer",
+            "Civil Engineer"
+        ]
+    },
+    "185": {
+        "name": "Nacira Ait Oudhia",
+        "skills": [
+            "Esthetics",
+            "Skincare Treatments",
+            "Client Consultation",
+            "Hygiene",
+            "Manual Dexterity"
+        ],
+        "Years of Experience": "5",
+        "salary_range": "55000 - 75000 DZD",
+        "preferred_locations": [
+            "Tizi Ouzou",
+            "Algiers",
+            "Bejaia"
+        ],
+        "desired_jobs": [
+            "Beautician",
+            "Esthetician"
+        ]
+    },
+    "186": {
+        "name": "Ramzi Bouzidane",
+        "skills": [
+            "Systems Engineering",
+            "Server Administration (Win/Lin)",
+            "Virtualization",
+            "Networking",
+            "Scripting",
+            "Problem Solving"
+        ],
+        "Years of Experience": "9",
+        "salary_range": "125000 - 165000 DZD",
+        "preferred_locations": [
+            "Algiers",
+            "Setif",
+            "Constantine"
+        ],
+        "desired_jobs": [
+            "Systems Engineer",
+            "Infrastructure Engineer"
+        ]
+    },
+    "187": {
+        "name": "Wissam Saadi",
+        "skills": [
+            "Digital Marketing Management",
+            "Strategy",
+            "SEO/SEM",
+            "Team Leadership",
+            "Budgeting",
+            "Analytics"
+        ],
+        "Years of Experience": "10",
+        "salary_range": "160000 - 210000 DZD",
+        "preferred_locations": [
+            "Algiers",
+            "Oran"
+        ],
+        "desired_jobs": [
+            "Digital Marketing Manager",
+            "Head of Marketing"
+        ]
+    },
+    "188": {
+        "name": "Lina Khelifi",
+        "skills": [
+            "Executive Chef",
+            "Fine Dining",
+            "Menu Creation",
+            "Kitchen Leadership",
+            "Cost Control",
+            "Creativity"
+        ],
+        "Years of Experience": "15",
+        "salary_range": "170000 - 230000 DZD",
+        "preferred_locations": [
+            "Algiers (Hotels)",
+            "Oran (Hotels)"
+        ],
+        "desired_jobs": [
+            "Executive Chef",
+            "Head Chef"
+        ]
+    },
+    "189": {
+        "name": "Hicham Benali",
+        "skills": [
+            "IT Project Management",
+            "Agile/Scrum",
+            "Planning",
+            "Risk Management",
+            "Communication",
+            "Leadership"
+        ],
+        "Years of Experience": "12",
+        "salary_range": "170000 - 220000 DZD",
+        "preferred_locations": [
+            "Algiers",
+            "Oran",
+            "Setif"
+        ],
+        "desired_jobs": [
+            "IT Project Manager",
+            "Technical Program Manager"
+        ]
+    },
+    "190": {
+        "name": "Soraya Mekideche",
+        "skills": [
+            "Journalism",
+            "Investigative Skills",
+            "Writing",
+            "Interviewing",
+            "Ethics",
+            "Multimedia Skills"
+        ],
+        "Years of Experience": "6",
+        "salary_range": "80000 - 100000 DZD",
+        "preferred_locations": [
+            "Algiers",
+            "Constantine",
+            "Oran"
+        ],
+        "desired_jobs": [
+            "Journalist",
+            "Investigative Reporter"
+        ]
+    },
+    "191": {
+        "name": "Fateh Djaballah",
+        "skills": [
+            "Construction Supervision",
+            "Team Coordination",
+            "Blueprint Reading",
+            "Safety Enforcement",
+            "Problem Solving"
+        ],
+        "Years of Experience": "14",
+        "salary_range": "115000 - 145000 DZD",
+        "preferred_locations": [
+            "Algiers",
+            "Oran",
+            "Setif",
+            "Annaba"
+        ],
+        "desired_jobs": [
+            "Construction Foreman",
+            "Site Supervisor"
+        ]
+    },
+    "192": {
+        "name": "Ryma Oukil",
+        "skills": [
+            "Business Intelligence",
+            "ETL",
+            "Data Warehousing",
+            "SQL",
+            "Reporting Tools",
+            "Analytical Skills"
+        ],
+        "Years of Experience": "7",
+        "salary_range": "115000 - 150000 DZD",
+        "preferred_locations": [
+            "Algiers",
+            "Constantine",
+            "Setif"
+        ],
+        "desired_jobs": [
+            "BI Developer",
+            "Data Warehouse Engineer"
+        ]
+    },
+    "193": {
+        "name": "Nabil Boudraa",
+        "skills": [
+            "Technical Writing",
+            "Documentation",
+            "Information Architecture",
+            "Clarity",
+            "Attention to Detail",
+            "Collaboration"
+        ],
+        "Years of Experience": "5",
+        "salary_range": "85000 - 110000 DZD",
+        "preferred_locations": [
+            "Algiers",
+            "Oran",
+            "Constantine"
+        ],
+        "desired_jobs": [
+            "Technical Writer",
+            "Documentation Specialist"
+        ]
+    },
+    "194": {
+        "name": "Malika Ferhane",
+        "skills": [
+            "Pediatric Nursing",
+            "Child Patient Care",
+            "Family Communication",
+            "Empathy",
+            "Clinical Skills"
+        ],
+        "Years of Experience": "8",
+        "salary_range": "90000 - 115000 DZD",
+        "preferred_locations": [
+            "Algiers (Hospitals)",
+            "Constantine (Hospitals)"
+        ],
+        "desired_jobs": [
+            "Pediatric Nurse",
+            "Staff Nurse"
+        ]
+    },
+    "195": {
+        "name": "Karim Chaib",
+        "skills": [
+            "Mobile Development Lead (Android)",
+            "Kotlin/Java",
+            "Architecture",
+            "Mentoring",
+            "Code Quality",
+            "Leadership"
+        ],
+        "Years of Experience": "9",
+        "salary_range": "170000 - 215000 DZD",
+        "preferred_locations": [
+            "Algiers",
+            "Oran"
+        ],
+        "desired_jobs": [
+            "Android Team Lead",
+            "Mobile Architect"
+        ]
+    },
+    "196": {
+        "name": "Fatiha Meziane",
+        "skills": [
+            "University Teaching (Economics)",
+            "Research",
+            "Lecturing",
+            "Student Guidance",
+            "Critical Thinking"
+        ],
+        "Years of Experience": "15",
+        "salary_range": "145000 - 190000 DZD",
+        "preferred_locations": [
+            "Algiers (University)",
+            "Constantine (University)"
+        ],
+        "desired_jobs": [
+            "University Professor",
+            "Researcher"
+        ]
+    },
+    "197": {
+        "name": "Said Belkheir",
+        "skills": [
+            "Automotive Electrics",
+            "Diagnostics",
+            "Wiring Repair",
+            "Problem Solving",
+            "Technical Aptitude"
+        ],
+        "Years of Experience": "10",
+        "salary_range": "80000 - 100000 DZD",
+        "preferred_locations": [
+            "Setif",
+            "Algiers",
+            "Batna"
+        ],
+        "desired_jobs": [
+            "Auto Electrician",
+            "Mechanic"
+        ]
+    },
+    "198": {
+        "name": "Imane Bouabdallah",
+        "skills": [
+            "Recruitment",
+            "Sourcing",
+            "Interviewing",
+            "Candidate Management",
+            "Communication",
+            "Networking"
+        ],
+        "Years of Experience": "4",
+        "salary_range": "75000 - 95000 DZD",
+        "preferred_locations": [
+            "Algiers",
+            "Oran",
+            "Constantine"
+        ],
+        "desired_jobs": [
+            "Recruiter",
+            "Talent Acquisition Specialist"
+        ]
+    },
+    "199": {
+        "name": "Abderrahim Zitouni",
+        "skills": [
+            "Painting",
+            "Surface Prep",
+            "Application Techniques",
+            "Attention to Detail",
+            "Reliability"
+        ],
+        "Years of Experience": "12",
+        "salary_range": "70000 - 90000 DZD",
+        "preferred_locations": [
+            "Algiers",
+            "Oran",
+            "Setif",
+            "El Eulma"
+        ],
+        "desired_jobs": [
+            "Painter",
+            "Decorator"
+        ]
+    },
+    "200": {
+        "name": "Chahrazed Lamara",
+        "skills": [
+            "Product Management",
+            "Roadmap Planning",
+            "User Stories",
+            "Market Analysis",
+            "Communication",
+            "Prioritization"
+        ],
+        "Years of Experience": "8",
+        "salary_range": "150000 - 195000 DZD",
+        "preferred_locations": [
+            "Algiers",
+            "Oran"
+        ],
+        "desired_jobs": [
+            "Product Manager",
+            "Product Owner"
+        ]
+    },
+    "201": {
+        "name": "Hamza Bouakkaz",
+        "skills": [
+            "Machine Learning",
+            "Python",
+            "TensorFlow/PyTorch",
+            "Model Deployment",
+            "Analytical Skills",
+            "Problem Solving"
+        ],
+        "Years of Experience": "6",
+        "salary_range": "140000 - 180000 DZD",
+        "preferred_locations": [
+            "Algiers",
+            "Setif"
+        ],
+        "desired_jobs": [
+            "Machine Learning Engineer",
+            "Data Scientist"
+        ]
+    },
+    "202": {
+        "name": "Nawal Benkacem",
+        "skills": [
+            "Elementary Teaching",
+            "Pedagogy",
+            "Classroom Management",
+            "Patience",
+            "Creativity",
+            "Communication"
+        ],
+        "Years of Experience": "5",
+        "salary_range": "65000 - 80000 DZD",
+        "preferred_locations": [
+            "Constantine",
+            "Batna",
+            "Setif"
+        ],
+        "desired_jobs": [
+            "Elementary School Teacher"
+        ]
+    },
+    "203": {
+        "name": "Sofiane Belabbes",
+        "skills": [
+            "Telecom Technician",
+            "Fiber Optics",
+            "Network Installation",
+            "Troubleshooting",
+            "Technical Skills",
+            "Safety Conscious"
+        ],
+        "Years of Experience": "7",
+        "salary_range": "85000 - 105000 DZD",
+        "preferred_locations": [
+            "Algiers",
+            "Oran",
+            "Constantine",
+            "Setif"
+        ],
+        "desired_jobs": [
+            "Telecom Technician",
+            "Fiber Optic Technician"
+        ]
+    },
+    "204": {
+        "name": "Rania Haddadi",
+        "skills": [
+            "UX Writing",
+            "Microcopy",
+            "Content Design",
+            "User Empathy",
+            "Collaboration",
+            "Attention to Detail"
+        ],
+        "Years of Experience": "4",
+        "salary_range": "80000 - 100000 DZD",
+        "preferred_locations": [
+            "Algiers",
+            "Oran"
+        ],
+        "desired_jobs": [
+            "UX Writer",
+            "Content Designer"
+        ]
+    },
+    "205": {
+        "name": "Abdelaziz Naili",
+        "skills": [
+            "Truck Driving (Heavy Goods)",
+            "Route Planning",
+            "Safety",
+            "Logbook Maintenance",
+            "Reliability"
+        ],
+        "Years of Experience": "15",
+        "salary_range": "75000 - 95000 DZD",
+        "preferred_locations": [
+            "Algiers",
+            "Setif",
+            "Oran",
+            "Hassi Messaoud"
+        ],
+        "desired_jobs": [
+            "Truck Driver",
+            "HGV Driver"
+        ]
+    },
+    "206": {
+        "name": "Karima Boualem",
+        "skills": [
+            "Event Management",
+            "Planning",
+            "Budgeting",
+            "Vendor Negotiation",
+            "Coordination",
+            "Problem Solving"
+        ],
+        "Years of Experience": "9",
+        "salary_range": "115000 - 150000 DZD",
+        "preferred_locations": [
+            "Algiers",
+            "Oran",
+            "Constantine"
+        ],
+        "desired_jobs": [
+            "Event Manager",
+            "Conference Manager"
+        ]
+    },
+    "207": {
+        "name": "Yacine Debbih",
+        "skills": [
+            "Environmental Engineering",
+            "Impact Assessment",
+            "Waste Management",
+            "Regulatory Compliance",
+            "Analytical Skills"
+        ],
+        "Years of Experience": "7",
+        "salary_range": "115000 - 145000 DZD",
+        "preferred_locations": [
+            "Algiers",
+            "Skikda",
+            "Annaba"
+        ],
+        "desired_jobs": [
+            "Environmental Engineer",
+            "HSE Engineer"
+        ]
+    },
+    "208": {
+        "name": "Meriem Azzouzi",
+        "skills": [
+            "Pastry Chef",
+            "Baking",
+            "Cake Decorating",
+            "Creativity",
+            "Hygiene Standards",
+            "Teamwork"
+        ],
+        "Years of Experience": "6",
+        "salary_range": "75000 - 100000 DZD",
+        "preferred_locations": [
+            "Algiers",
+            "Oran",
+            "Constantine"
+        ],
+        "desired_jobs": [
+            "Pastry Chef",
+            "Baker"
+        ]
+    },
+    "209": {
+        "name": "Nassim Ferhat",
+        "skills": [
+            "Database Development",
+            "SQL",
+            "Stored Procedures",
+            "Database Design",
+            "Optimization",
+            "Logical Thinking"
+        ],
+        "Years of Experience": "8",
+        "salary_range": "115000 - 145000 DZD",
+        "preferred_locations": [
+            "Algiers",
+            "Constantine",
+            "Setif"
+        ],
+        "desired_jobs": [
+            "Database Developer",
+            "SQL Developer"
+        ]
+    },
+    "210": {
+        "name": "Linda Bekhti",
+        "skills": [
+            "Medical Lab Technology",
+            "Sample Analysis",
+            "Equipment Operation",
+            "Quality Control",
+            "Accuracy",
+            "Attention to Detail"
+        ],
+        "Years of Experience": "5",
+        "salary_range": "70000 - 90000 DZD",
+        "preferred_locations": [
+            "Algiers",
+            "Oran",
+            "Setif"
+        ],
+        "desired_jobs": [
+            "Medical Lab Technician",
+            "Clinical Lab Scientist"
+        ]
+    },
+    "211": {
+        "name": "Reda Bencherif",
+        "skills": [
+            "IT Auditing",
+            "Risk Assessment",
+            "Compliance",
+            "Controls Testing",
+            "Reporting",
+            "Analytical Skills"
+        ],
+        "Years of Experience": "9",
+        "salary_range": "135000 - 170000 DZD",
+        "preferred_locations": [
+            "Algiers",
+            "Oran"
+        ],
+        "desired_jobs": [
+            "IT Auditor",
+            "Risk & Compliance Analyst"
+        ]
+    },
+    "212": {
+        "name": "Samia Lounes",
+        "skills": [
+            "Social Media Management",
+            "Content Strategy",
+            "Community Engagement",
+            "Analytics",
+            "Creativity",
+            "Communication"
+        ],
+        "Years of Experience": "6",
+        "salary_range": "90000 - 115000 DZD",
+        "preferred_locations": [
+            "Algiers",
+            "Oran",
+            "Tizi Ouzou"
+        ],
+        "desired_jobs": [
+            "Social Media Manager",
+            "Digital Marketing Specialist"
+        ]
+    },
+    "213": {
+        "name": "Fateh Benaissa",
+        "skills": [
+            "Renewable Energy",
+            "Solar PV Design",
+            "Energy Efficiency",
+            "Feasibility Studies",
+            "Problem Solving"
+        ],
+        "Years of Experience": "7",
+        "salary_range": "125000 - 160000 DZD",
+        "preferred_locations": [
+            "Algiers",
+            "Adrar",
+            "Ghardaia"
+        ],
+        "desired_jobs": [
+            "Renewable Energy Engineer",
+            "Solar Engineer"
+        ]
+    },
+    "214": {
+        "name": "Djamila Laroussi",
+        "skills": [
+            "Administrative Management",
+            "Office Coordination",
+            "Supervision",
+            "Organization",
+            "Problem Solving",
+            "Communication"
+        ],
+        "Years of Experience": "17",
+        "salary_range": "125000 - 165000 DZD",
+        "preferred_locations": [
+            "Algiers",
+            "Constantine"
+        ],
+        "desired_jobs": [
+            "Administrative Manager",
+            "Head of Administration"
+        ]
+    },
+    "215": {
+        "name": "Aminata Diallo",
+        "skills": [
+            "Executive Support",
+            "Scheduling",
+            "Travel Arrangements",
+            "Communication",
+            "Discretion",
+            "MS Office Pro"
+        ],
+        "Years of Experience": "10",
+        "salary_range": "90000 - 115000 DZD",
+        "preferred_locations": [
+            "Algiers",
+            "Oran"
+        ],
+        "desired_jobs": [
+            "Executive Assistant",
+            "Senior Administrative Assistant"
+        ]
+    },
+    "216": {
+        "name": "Sofiane Maouche",
+        "skills": [
+            "Business Development",
+            "Sales Strategy",
+            "Negotiation",
+            "Client Relationship Management",
+            "Leadership",
+            "Results Driven"
+        ],
+        "Years of Experience": "12",
+        "salary_range": "150000 - 200000 DZD",
+        "preferred_locations": [
+            "Algiers",
+            "Setif",
+            "Oran"
+        ],
+        "desired_jobs": [
+            "Business Development Manager",
+            "Commercial Manager"
+        ]
+    },
+    "217": {
+        "name": "Fella Abada",
+        "skills": [
+            "Biomedical Research",
+            "Cell Culture",
+            "Molecular Biology Techniques",
+            "Data Analysis",
+            "Scientific Writing",
+            "Problem Solving"
+        ],
+        "Years of Experience": "6",
+        "salary_range": "95000 - 125000 DZD",
+        "preferred_locations": [
+            "Algiers",
+            "Constantine"
+        ],
+        "desired_jobs": [
+            "Research Scientist",
+            "Postdoctoral Researcher"
+        ]
+    },
+    "218": {
+        "name": "rachid zidani",
+        "skills": [
+            "Diagnosis",
+            "Patient Care",
+            "Emergency Response"
+        ],
+        "Years of Experience": "11",
+        "salary_range": "80000 - 110000 DZD",
+        "preferred_locations": [
+            "Algiers ",
+            "Constantine "
+        ],
+        "desired_jobs": [
+            "Medical Doctor",
+            "Postdoctoral Researcher"
+        ]
+    },
+    "219": {
+        "name": "lydia alioua",
+        "skills": [
+            "Diagnosis",
+            "Patient Care",
+            "Emergency Response"
+        ],
+        "Years of Experience": "7",
+        "salary_range": "90000 - 120000 DZD",
+        "preferred_locations": [
+            "Algiers",
+            "setif"
+        ],
+        "desired_jobs": [
+            "Medical Doctor",
+            "Postdoctoral Researcher"
+        ]
+    },
+    "220": {
+        "name": "malak fehane",
+        "skills": [
+            "Diagnosis",
+            "Patient Care",
+            "Emergency Response"
+        ],
+        "Years of Experience": "3",
+        "salary_range": "70000 - 100000 DZD",
+        "preferred_locations": [
+            "bejaia",
+            "setif"
+        ],
+        "desired_jobs": [
+            "Medical Doctor"
+            
+        ]
+    },
+    "221": {
+        "name": "lydia alioua",
+        "skills": [
+            "Diagnosis",
+            "Patient Care",
+            "Emergency Response"
+        ],
+        "Years of Experience": "7",
+        "salary_range": "90000 - 120000 DZD",
+        "preferred_locations": [
+             "bejaia",
+            "setif"
+        ],
+        "desired_jobs": [
+            "Medical Doctor",
+            "Postdoctoral Researcher"
+        ]
+    },
+    "222": {
+        "name": "Hamid Bachir",
+        "skills":[
+            "Pharmacology",
+             "Inventory Management",
+              "Prescription Review",
+              "Biomedical Research",
+              "Molecular Biology Techniques",
+              "Scientific Writing"
+            ],
+        "Years of Experience": "5",
+        "salary_range": "70000 - 100000 DZD",
+        "preferred_locations": [
+            "Adrar",
+            "Ghardaia"
+        ],
+        "desired_jobs": [
+            "Pharmacist",
+            "Research Scientist"
+        ]
+    },
+    "223": {
+        "name": "Nassim Allam",
+        "skills":[
+            "Pharmacology",
+             "Inventory Management",
+              "Prescription Review",
+              "Biomedical Research",
+              "Molecular Biology Techniques",
+              "Scientific Writing"
+            ],
+        "Years of Experience": "2",
+        "salary_range": "70000 - 90000 DZD",
+        "preferred_locations": [
+            "Oran",
+            "Arzew",
+            "Mostaganem"
+        ],
+        "desired_jobs": [
+            "Pharmacist",
+            "Research Scientist"
+        ]
+    },
+    "224": {
+        "name": "Arhab Samir",
+        "skills":[
+            "Pharmacology",
+             "Inventory Management",
+              "Prescription Review",
+              "Biomedical Research",
+              "Molecular Biology Techniques",
+              "Scientific Writing"
+            ],
+        "Years of Experience": "9",
+        "salary_range": "90000 - 120000 DZD",
+        "preferred_locations": [
+            "Algiers",
+            "Oran",
+            "Constantine"
+        ],
+        "desired_jobs": [
+            "Pharmacist",
+            "Research Scientist"
+        ]
+    },
+    "225": {
+        "name": "Kouache Abdeka",
+        "skills":[
+            "Pharmacology",
+             "Inventory Management",
+              "Prescription Review",
+              "Biomedical Research",
+              "Molecular Biology Techniques",
+              "Scientific Writing"
+            ],
+        "Years of Experience": "15",
+        "salary_range": "120000 - 150000 DZD",
+        "preferred_locations": [
+            "Algiers",
+            "Setif",
+            "Oran"
+        ],
+        "desired_jobs": [
+            "Pharmacist",
+            "Research Scientist"
+        ]
+    }
+}
+
+
